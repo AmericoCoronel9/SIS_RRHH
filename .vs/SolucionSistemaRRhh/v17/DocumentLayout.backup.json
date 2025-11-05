@@ -1,0 +1,274 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\dbcontext\\sisrrhhp\u00F3nponpuricontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\dbcontext\\sisrrhhp\u00F3nponpuricontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF0663E5-BB85-4D89-BCAE-9C0BAF40701C}|SistemaRRHH.IOC\\SistemaRRHH.IOC.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.ioc\\dependencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF0663E5-BB85-4D89-BCAE-9C0BAF40701C}|SistemaRRHH.IOC\\SistemaRRHH.IOC.csproj|solutionrelative:sistemarrhh.ioc\\dependencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\sistemarrhh.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\sistemarrhh.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\wwwroot\\img\\undraw_profile_1.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\wwwroot\\img\\undraw_profile_1.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\wwwroot\\img\\undraw_profile.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\wwwroot\\img\\undraw_profile.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\wwwroot\\css\\sb-admin-2.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\wwwroot\\css\\sb-admin-2.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\wwwroot\\css\\sb-admin-2.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\wwwroot\\css\\sb-admin-2.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\wwwroot\\vendor\\sweetalert\\sweetalert.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\wwwroot\\vendor\\sweetalert\\sweetalert.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SistemaRRHH.BLL.csproj",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj",
+              "RelativeDocumentMoniker": "SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj",
+              "RelativeToolTip": "SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-21T23:28:00.099Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SisRrhhP\u00F3nponpuriContext.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\DBContext\\SisRrhhP\u00F3nponpuriContext.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\DBContext\\SisRrhhP\u00F3nponpuriContext.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\DBContext\\SisRrhhP\u00F3nponpuriContext.cs",
+              "RelativeToolTip": "SistemaRRHH.DAT\\DBContext\\SisRrhhP\u00F3nponpuriContext.cs",
+              "ViewState": "AgIAADUEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T23:35:17.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "SistemaRrhhWeb\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T01:51:33.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SistemaRrhhWeb\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T01:51:38.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SistemaRrhhWeb\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T05:46:21.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dependencia.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.IOC\\Dependencia.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.IOC\\Dependencia.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.IOC\\Dependencia.cs",
+              "RelativeToolTip": "SistemaRRHH.IOC\\Dependencia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T05:40:47.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "SistemaRrhhWeb\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T01:51:34.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "undraw_profile_1.svg",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\wwwroot\\img\\undraw_profile_1.svg",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\wwwroot\\img\\undraw_profile_1.svg",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\wwwroot\\img\\undraw_profile_1.svg",
+              "RelativeToolTip": "SistemaRrhhWeb\\wwwroot\\img\\undraw_profile_1.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKTSURBVDhPjVNLSFRRGP7unTsz9w75uOaMZlMNpo1aFFJRodRGN7UwatMiKgga3JgVRBSNSA8RooUFLRycCCpc9ITIFi0EW\u002BhCW/gONYUcxplsQL13nKv3dM6ZGV\u002BE9N37c\u002B455/\u002B\u002B/7s/5whYA7/fP5L63BSCIDxvbGxsAiEktZQEE6Brm6K1tXWS5TU0NNQyjsiZKQgCBgBChQ2Q\u002BfswpytgDLmg9zihD9XBNJfhcrlstPoeqlVPRS6uCBDy1broLnN29PkxPeaFFmpC79gOdEu9sB8KQRt\u002Bz/NUVbUGAoGpJIfc5j2gZIuv3fam/sCNGrdjGLGwE23hR\u002BiMeBCKAbXlOTgfr0VW9QfqD4iEZ5BIJNAWDI5yB75X0tXqwrc1JZk90MKVUEq/4UplFc4W5UKwiHjaO4tx90NWiYfT5cQuj4dRITLrZfn9104XtOD3\u002BE4z7/BrqIoKZ4YM37E8XNifA4vdiuCIApPzWY9Wmy9h6UfOpd13t89FstEceyF2PJlAfNHkm6y6xSbxcTASpyuMyFT4NoeI6PV6mzEvvIy0oO\u002BXPVGULaMs186jVLVil0zzF\u002BI4ki\u002BnqjP\u002BGgemrp0Z\u002BHn8T0d0nyrOTky\u002B8x0tNoxE0iZrcSqXz5lAcroCcXkeBcGpyzcnowRTDk9xoDuEmbkE5vRlfB6cRcWzIXibv\u002BNTf5ST0y7SEBa6MGIaOFje2VUnZSgPTFECMZM9YCeLde6cdwvuVLlXrVMFWXGAHqRRaUlDezyEic6tlbFBbW/oS8nHbf0RDZIooDDLipPeTJwozIJJH4EIoG/y1/6Fe/5bj6lFousa0WjoWjoWiLYhGNidWHcXDNhOsVGWFSg0ZCUdDigbIo11Zv73Oq8C\u002BAsr5V2IWWNA0gAAAABJRU5ErkJggg==",
+              "WhenOpened": "2025-10-22T06:23:12.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "sb-admin-2.min.css",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\wwwroot\\css\\sb-admin-2.min.css",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\wwwroot\\css\\sb-admin-2.min.css",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\wwwroot\\css\\sb-admin-2.min.css",
+              "RelativeToolTip": "SistemaRrhhWeb\\wwwroot\\css\\sb-admin-2.min.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-22T06:22:25.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "undraw_profile.svg",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\wwwroot\\img\\undraw_profile.svg",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\wwwroot\\img\\undraw_profile.svg",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\wwwroot\\img\\undraw_profile.svg",
+              "RelativeToolTip": "SistemaRrhhWeb\\wwwroot\\img\\undraw_profile.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKTSURBVDhPjVNLSFRRGP7unTsz9w75uOaMZlMNpo1aFFJRodRGN7UwatMiKgga3JgVRBSNSA8RooUFLRycCCpc9ITIFi0EW\u002BhCW/gONYUcxplsQL13nKv3dM6ZGV\u002BE9N37c\u002B455/\u002B\u002B/7s/5whYA7/fP5L63BSCIDxvbGxsAiEktZQEE6Brm6K1tXWS5TU0NNQyjsiZKQgCBgBChQ2Q\u002BfswpytgDLmg9zihD9XBNJfhcrlstPoeqlVPRS6uCBDy1broLnN29PkxPeaFFmpC79gOdEu9sB8KQRt\u002Bz/NUVbUGAoGpJIfc5j2gZIuv3fam/sCNGrdjGLGwE23hR\u002BiMeBCKAbXlOTgfr0VW9QfqD4iEZ5BIJNAWDI5yB75X0tXqwrc1JZk90MKVUEq/4UplFc4W5UKwiHjaO4tx90NWiYfT5cQuj4dRITLrZfn9104XtOD3\u002BE4z7/BrqIoKZ4YM37E8XNifA4vdiuCIApPzWY9Wmy9h6UfOpd13t89FstEceyF2PJlAfNHkm6y6xSbxcTASpyuMyFT4NoeI6PV6mzEvvIy0oO\u002BXPVGULaMs186jVLVil0zzF\u002BI4ki\u002BnqjP\u002BGgemrp0Z\u002BHn8T0d0nyrOTky\u002B8x0tNoxE0iZrcSqXz5lAcroCcXkeBcGpyzcnowRTDk9xoDuEmbkE5vRlfB6cRcWzIXibv\u002BNTf5ST0y7SEBa6MGIaOFje2VUnZSgPTFECMZM9YCeLde6cdwvuVLlXrVMFWXGAHqRRaUlDezyEic6tlbFBbW/oS8nHbf0RDZIooDDLipPeTJwozIJJH4EIoG/y1/6Fe/5bj6lFousa0WjoWjoWiLYhGNidWHcXDNhOsVGWFSg0ZCUdDigbIo11Zv73Oq8C\u002BAsr5V2IWWNA0gAAAABJRU5ErkJggg==",
+              "WhenOpened": "2025-10-22T06:22:52.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T05:42:23.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "sb-admin-2.css",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\wwwroot\\css\\sb-admin-2.css",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\wwwroot\\css\\sb-admin-2.css",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\wwwroot\\css\\sb-admin-2.css",
+              "RelativeToolTip": "SistemaRrhhWeb\\wwwroot\\css\\sb-admin-2.css",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-22T05:18:59.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "SistemaRrhhWeb\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-22T05:45:28.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T05:42:33.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "sweetalert.css",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\wwwroot\\vendor\\sweetalert\\sweetalert.css",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\wwwroot\\vendor\\sweetalert\\sweetalert.css",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\wwwroot\\vendor\\sweetalert\\sweetalert.css",
+              "RelativeToolTip": "SistemaRrhhWeb\\wwwroot\\vendor\\sweetalert\\sweetalert.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-22T05:24:38.96Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

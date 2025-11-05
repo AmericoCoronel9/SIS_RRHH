@@ -1,0 +1,15 @@
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\bin\Debug\net8.0\SistemaRRHH.DAT.deps.json
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\bin\Debug\net8.0\SistemaRRHH.DAT.dll
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\bin\Debug\net8.0\SistemaRRHH.DAT.pdb
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\obj\Debug\net8.0\SistemaRRHH.DAT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\obj\Debug\net8.0\SistemaRRHH.DAT.AssemblyInfoInputs.cache
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\obj\Debug\net8.0\SistemaRRHH.DAT.AssemblyInfo.cs
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\obj\Debug\net8.0\SistemaRRHH.DAT.csproj.CoreCompileInputs.cache
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\obj\Debug\net8.0\SistemaRRHH.DAT.dll
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\obj\Debug\net8.0\refint\SistemaRRHH.DAT.dll
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\obj\Debug\net8.0\SistemaRRHH.DAT.pdb
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\obj\Debug\net8.0\ref\SistemaRRHH.DAT.dll
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\bin\Debug\net8.0\SistemaRRHH.Entity.dll
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\bin\Debug\net8.0\SistemaRRHH.Entity.pdb
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\obj\Debug\net8.0\SistemaRRHH.DAT.csproj.AssemblyReference.cache
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\obj\Debug\net8.0\SistemaR.5507CAAB.Up2Date

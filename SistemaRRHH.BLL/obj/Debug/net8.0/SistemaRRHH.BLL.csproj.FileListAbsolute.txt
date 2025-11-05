@@ -1,0 +1,17 @@
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.BLL\bin\Debug\net8.0\SistemaRRHH.BLL.deps.json
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.BLL\bin\Debug\net8.0\SistemaRRHH.BLL.dll
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.BLL\bin\Debug\net8.0\SistemaRRHH.BLL.pdb
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.BLL\obj\Debug\net8.0\SistemaRRHH.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.BLL\obj\Debug\net8.0\SistemaRRHH.BLL.AssemblyInfoInputs.cache
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.BLL\obj\Debug\net8.0\SistemaRRHH.BLL.AssemblyInfo.cs
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.BLL\obj\Debug\net8.0\SistemaRRHH.BLL.csproj.CoreCompileInputs.cache
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.BLL\obj\Debug\net8.0\SistemaRRHH.BLL.dll
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.BLL\obj\Debug\net8.0\refint\SistemaRRHH.BLL.dll
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.BLL\obj\Debug\net8.0\SistemaRRHH.BLL.pdb
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.BLL\obj\Debug\net8.0\ref\SistemaRRHH.BLL.dll
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.BLL\bin\Debug\net8.0\SistemaRRHH.DAT.dll
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.BLL\bin\Debug\net8.0\SistemaRRHH.Entity.dll
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.BLL\bin\Debug\net8.0\SistemaRRHH.DAT.pdb
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.BLL\bin\Debug\net8.0\SistemaRRHH.Entity.pdb
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.BLL\obj\Debug\net8.0\SistemaRRHH.BLL.csproj.AssemblyReference.cache
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.BLL\obj\Debug\net8.0\SistemaR.65AA6155.Up2Date
