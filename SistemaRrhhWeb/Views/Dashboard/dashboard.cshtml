@@ -1,0 +1,346 @@
+﻿
+@{
+    ViewData["Title"] = "dashboard";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>dashboard</h1>
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- 2. CONFIGURACIÓN ANTI-CONFLICTO -->
+<script>
+    tailwind.config = {
+        prefix: 'tw-',
+        corePlugins: {
+            preflight: false,
+        }
+    }
+</script>
+
+<style>
+    /* Estilos base */
+    .dashboard-view {
+        font-family: 'Inter', system-ui, sans-serif;
+        background-color: #f8fafc; /* Fondo gris azulado muy claro */
+        padding: 1.5rem;
+        border-radius: 0.75rem;
+    }
+
+        /* Reset local seguro */
+        .dashboard-view * {
+            box-sizing: border-box;
+            border-width: 0;
+            border-style: solid;
+            border-color: #e2e8f0;
+        }
+
+    /* Clases de utilidad personalizadas */
+    .icon-lg {
+        width: 3rem;
+        height: 3rem;
+    }
+
+    .icon-md {
+        width: 1.5rem;
+        height: 1.5rem;
+    }
+
+    .icon-sm {
+        width: 1.25rem;
+        height: 1.25rem;
+    }
+
+    /* Gráfico de Dona con CSS puro (Conic Gradient) */
+    .donut-chart {
+        width: 160px;
+        height: 160px;
+        border-radius: 50%;
+        background: conic-gradient( #3b82f6 0% 45%, /* TI - 45% */
+        #10b981 45% 70%, /* Ventas - 25% */
+        #f59e0b 70% 90%, /* Marketing - 20% */
+        #ef4444 90% 100% /* RRHH - 10% */
+        );
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+        /* Agujero de la dona */
+        .donut-chart::after {
+            content: "";
+            position: absolute;
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            background-color: white;
+        }
+
+    /* Scrollbar invisible para tablas */
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+</style>
+
+<!-- Contenedor Principal -->
+<div class="dashboard-view tw-w-full">
+
+    <!-- HEADER -->
+    <div class="tw-mb-8 tw-flex tw-flex-col md:tw-flex-row tw-justify-between tw-items-start md:tw-items-center tw-gap-4">
+        <div>
+            <h1 class="tw-text-2xl tw-font-bold tw-text-slate-800 tw-m-0">Panel de Control</h1>
+            <p class="tw-text-slate-500 tw-mt-1 tw-text-sm">Bienvenido de nuevo, Administrador</p>
+        </div>
+        <div class="tw-flex tw-gap-3">
+            <button class="tw-bg-white hover:tw-bg-gray-50 tw-text-slate-700 tw-px-4 tw-py-2 tw-rounded-lg tw-font-medium tw-transition tw-shadow-sm tw-border tw-border-slate-200 tw-flex tw-items-center">
+                <svg class="icon-sm tw-mr-2 tw-text-slate-500" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zM7 10h2v7H7zm4-3h2v10h-2zm4 6h2v4h-2z" fill="currentColor" /></svg>
+                Reportes
+            </button>
+            <button class="tw-bg-blue-600 hover:tw-bg-blue-700 tw-text-white tw-px-4 tw-py-2 tw-rounded-lg tw-font-medium tw-transition tw-shadow-sm tw-flex tw-items-center tw-border-0">
+                <svg class="icon-sm tw-mr-2 tw-fill-current" viewBox="0 0 24 24"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" /></svg>
+                Añadir Empleado
+            </button>
+        </div>
+    </div>
+
+    <!-- SECCIÓN 1: KPIS (Tarjetas) -->
+    <div class="tw-grid tw-grid-cols-1 md:tw-grid-cols-2 lg:tw-grid-cols-4 tw-gap-6 tw-mb-8">
+
+        <!-- KPI 1 -->
+        <div class="tw-bg-white tw-p-6 tw-rounded-xl tw-shadow-[0_2px_10px_-3px_rgba(6,81,237,0.1)] tw-border tw-border-slate-100 tw-transition hover:tw-shadow-md">
+            <div class="tw-flex tw-justify-between tw-items-start">
+                <div>
+                    <p class="tw-text-xs tw-font-bold tw-text-slate-400 tw-uppercase tw-tracking-wider">Total Empleados</p>
+                    <h3 class="tw-text-3xl tw-font-bold tw-text-slate-800 tw-mt-2 tw-mb-1">1,245</h3>
+                    <span class="tw-text-xs tw-font-medium tw-text-emerald-600 tw-bg-emerald-50 tw-px-2 tw-py-1 tw-rounded-full">+12% este mes</span>
+                </div>
+                <div class="tw-p-3 tw-bg-blue-50 tw-rounded-lg tw-text-blue-600">
+                    <svg class="icon-md tw-fill-current" viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" /></svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- KPI 2 -->
+        <div class="tw-bg-white tw-p-6 tw-rounded-xl tw-shadow-[0_2px_10px_-3px_rgba(6,81,237,0.1)] tw-border tw-border-slate-100 tw-transition hover:tw-shadow-md">
+            <div class="tw-flex tw-justify-between tw-items-start">
+                <div>
+                    <p class="tw-text-xs tw-font-bold tw-text-slate-400 tw-uppercase tw-tracking-wider">Nómina (Mensual)</p>
+                    <h3 class="tw-text-3xl tw-font-bold tw-text-slate-800 tw-mt-2 tw-mb-1">$450k</h3>
+                    <span class="tw-text-xs tw-font-medium tw-text-slate-500">Actualizado hoy</span>
+                </div>
+                <div class="tw-p-3 tw-bg-violet-50 tw-rounded-lg tw-text-violet-600">
+                    <svg class="icon-md tw-fill-current" viewBox="0 0 24 24"><path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z" /></svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- KPI 3 -->
+        <div class="tw-bg-white tw-p-6 tw-rounded-xl tw-shadow-[0_2px_10px_-3px_rgba(6,81,237,0.1)] tw-border tw-border-slate-100 tw-transition hover:tw-shadow-md">
+            <div class="tw-flex tw-justify-between tw-items-start">
+                <div>
+                    <p class="tw-text-xs tw-font-bold tw-text-slate-400 tw-uppercase tw-tracking-wider">Ausentismo</p>
+                    <h3 class="tw-text-3xl tw-font-bold tw-text-slate-800 tw-mt-2 tw-mb-1">2.4%</h3>
+                    <span class="tw-text-xs tw-font-medium tw-text-red-500 tw-bg-red-50 tw-px-2 tw-py-1 tw-rounded-full">↑ 0.2% vs mes anterior</span>
+                </div>
+                <div class="tw-p-3 tw-bg-red-50 tw-rounded-lg tw-text-red-500">
+                    <svg class="icon-md tw-fill-current" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z" /></svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- KPI 4 -->
+        <div class="tw-bg-white tw-p-6 tw-rounded-xl tw-shadow-[0_2px_10px_-3px_rgba(6,81,237,0.1)] tw-border tw-border-slate-100 tw-transition hover:tw-shadow-md">
+            <div class="tw-flex tw-justify-between tw-items-start">
+                <div>
+                    <p class="tw-text-xs tw-font-bold tw-text-slate-400 tw-uppercase tw-tracking-wider">Vacantes</p>
+                    <h3 class="tw-text-3xl tw-font-bold tw-text-slate-800 tw-mt-2 tw-mb-1">12</h3>
+                    <span class="tw-text-xs tw-font-medium tw-text-blue-600 tw-bg-blue-50 tw-px-2 tw-py-1 tw-rounded-full">3 Urgentes</span>
+                </div>
+                <div class="tw-p-3 tw-bg-orange-50 tw-rounded-lg tw-text-orange-500">
+                    <svg class="icon-md tw-fill-current" viewBox="0 0 24 24"><path d="M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h20c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z" /></svg>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN 2: GRÁFICOS Y DISTRIBUCIÓN -->
+    <div class="tw-grid tw-grid-cols-1 lg:tw-grid-cols-3 tw-gap-8 tw-mb-8">
+
+        <!-- Columna Izquierda: Gráfico Barras -->
+        <div class="lg:tw-col-span-2 tw-bg-white tw-rounded-xl tw-shadow-sm tw-border tw-border-slate-100 tw-p-6">
+            <div class="tw-flex tw-justify-between tw-items-center tw-mb-8">
+                <h3 class="tw-font-bold tw-text-slate-800 tw-text-lg tw-m-0">Desempeño de Reclutamiento</h3>
+                <div class="tw-flex tw-gap-2">
+                    <span class="tw-w-3 tw-h-3 tw-rounded-full tw-bg-blue-500 tw-inline-block"></span> <span class="tw-text-xs tw-text-slate-500 tw-mr-2">Contratados</span>
+                    <span class="tw-w-3 tw-h-3 tw-rounded-full tw-bg-slate-200 tw-inline-block"></span> <span class="tw-text-xs tw-text-slate-500">Meta</span>
+                </div>
+            </div>
+
+            <!-- Gráfico CSS -->
+            <div class="tw-h-64 tw-flex tw-items-end tw-justify-between tw-gap-4 tw-px-2">
+                <!-- Barra 1 -->
+                <div class="tw-w-full tw-flex tw-flex-col tw-justify-end tw-gap-1 tw-h-full">
+                    <div class="tw-w-full tw-bg-slate-100 tw-rounded-full tw-relative" style="height: 100%">
+                        <div class="tw-absolute tw-bottom-0 tw-w-full tw-bg-blue-500 tw-rounded-full tw-transition-all tw-duration-1000" style="height: 45%"></div>
+                    </div>
+                    <span class="tw-text-xs tw-text-slate-400 tw-text-center">Ene</span>
+                </div>
+                <!-- Barra 2 -->
+                <div class="tw-w-full tw-flex tw-flex-col tw-justify-end tw-gap-1 tw-h-full">
+                    <div class="tw-w-full tw-bg-slate-100 tw-rounded-full tw-relative" style="height: 100%">
+                        <div class="tw-absolute tw-bottom-0 tw-w-full tw-bg-blue-500 tw-rounded-full" style="height: 60%"></div>
+                    </div>
+                    <span class="tw-text-xs tw-text-slate-400 tw-text-center">Feb</span>
+                </div>
+                <!-- Barra 3 (Alta) -->
+                <div class="tw-w-full tw-flex tw-flex-col tw-justify-end tw-gap-1 tw-h-full">
+                    <div class="tw-w-full tw-bg-slate-100 tw-rounded-full tw-relative" style="height: 100%">
+                        <div class="tw-absolute tw-bottom-0 tw-w-full tw-bg-blue-600 tw-rounded-full tw-shadow-lg tw-shadow-blue-200" style="height: 85%"></div>
+                    </div>
+                    <span class="tw-text-xs tw-text-slate-800 tw-font-bold tw-text-center">Mar</span>
+                </div>
+                <!-- Barra 4 -->
+                <div class="tw-w-full tw-flex tw-flex-col tw-justify-end tw-gap-1 tw-h-full">
+                    <div class="tw-w-full tw-bg-slate-100 tw-rounded-full tw-relative" style="height: 100%">
+                        <div class="tw-absolute tw-bottom-0 tw-w-full tw-bg-blue-500 tw-rounded-full" style="height: 55%"></div>
+                    </div>
+                    <span class="tw-text-xs tw-text-slate-400 tw-text-center">Abr</span>
+                </div>
+                <!-- Barra 5 -->
+                <div class="tw-w-full tw-flex tw-flex-col tw-justify-end tw-gap-1 tw-h-full">
+                    <div class="tw-w-full tw-bg-slate-100 tw-rounded-full tw-relative" style="height: 100%">
+                        <div class="tw-absolute tw-bottom-0 tw-w-full tw-bg-blue-500 tw-rounded-full" style="height: 70%"></div>
+                    </div>
+                    <span class="tw-text-xs tw-text-slate-400 tw-text-center">May</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Columna Derecha: Donut Chart -->
+        <div class="tw-bg-white tw-rounded-xl tw-shadow-sm tw-border tw-border-slate-100 tw-p-6 tw-flex tw-flex-col tw-items-center tw-justify-center">
+            <h3 class="tw-font-bold tw-text-slate-800 tw-text-lg tw-mb-6 tw-self-start tw-w-full">Empleados por Depto.</h3>
+
+            <!-- Gráfico Dona -->
+            <div class="donut-chart tw-mb-6">
+                <div class="tw-text-center tw-z-10">
+                    <span class="tw-block tw-text-3xl tw-font-bold tw-text-slate-800">1.2k</span>
+                    <span class="tw-text-xs tw-text-slate-400">Total</span>
+                </div>
+            </div>
+
+            <!-- Leyenda -->
+            <div class="tw-w-full tw-space-y-3">
+                <div class="tw-flex tw-justify-between tw-items-center">
+                    <div class="tw-flex tw-items-center"><span class="tw-w-3 tw-h-3 tw-rounded-full tw-bg-blue-500 tw-mr-2"></span> <span class="tw-text-sm tw-text-slate-600">Tecnología</span></div>
+                    <span class="tw-text-sm tw-font-bold tw-text-slate-800">45%</span>
+                </div>
+                <div class="tw-flex tw-justify-between tw-items-center">
+                    <div class="tw-flex tw-items-center"><span class="tw-w-3 tw-h-3 tw-rounded-full tw-bg-emerald-500 tw-mr-2"></span> <span class="tw-text-sm tw-text-slate-600">Ventas</span></div>
+                    <span class="tw-text-sm tw-font-bold tw-text-slate-800">25%</span>
+                </div>
+                <div class="tw-flex tw-justify-between tw-items-center">
+                    <div class="tw-flex tw-items-center"><span class="tw-w-3 tw-h-3 tw-rounded-full tw-bg-amber-500 tw-mr-2"></span> <span class="tw-text-sm tw-text-slate-600">Marketing</span></div>
+                    <span class="tw-text-sm tw-font-bold tw-text-slate-800">20%</span>
+                </div>
+                <div class="tw-flex tw-justify-between tw-items-center">
+                    <div class="tw-flex tw-items-center"><span class="tw-w-3 tw-h-3 tw-rounded-full tw-bg-red-500 tw-mr-2"></span> <span class="tw-text-sm tw-text-slate-600">RRHH</span></div>
+                    <span class="tw-text-sm tw-font-bold tw-text-slate-800">10%</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN 3: TABLA Y ACCESOS RÁPIDOS -->
+    <div class="tw-grid tw-grid-cols-1 lg:tw-grid-cols-3 tw-gap-8">
+
+        <!-- Tabla de Candidatos (2/3) -->
+        <div class="lg:tw-col-span-2 tw-bg-white tw-rounded-xl tw-shadow-sm tw-border tw-border-slate-100 tw-overflow-hidden">
+            <div class="tw-p-6 tw-border-b tw-border-slate-100 tw-flex tw-justify-between tw-items-center">
+                <h3 class="tw-font-bold tw-text-slate-800 tw-text-lg tw-m-0">Candidatos Recientes</h3>
+                <a href="#" class="tw-text-sm tw-text-blue-600 tw-font-medium hover:tw-underline">Ver todo</a>
+            </div>
+            <div class="tw-overflow-x-auto no-scrollbar">
+                <table class="tw-w-full tw-text-left tw-border-collapse">
+                    <thead class="tw-bg-slate-50">
+                        <tr>
+                            <th class="tw-p-4 tw-text-xs tw-font-bold tw-text-slate-500 tw-uppercase">Candidato</th>
+                            <th class="tw-p-4 tw-text-xs tw-font-bold tw-text-slate-500 tw-uppercase">Puesto</th>
+                            <th class="tw-p-4 tw-text-xs tw-font-bold tw-text-slate-500 tw-uppercase">Fecha</th>
+                            <th class="tw-p-4 tw-text-xs tw-font-bold tw-text-slate-500 tw-uppercase">Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody class="tw-divide-y tw-divide-slate-100">
+                        <tr class="hover:tw-bg-slate-50 tw-transition">
+                            <td class="tw-p-4 tw-flex tw-items-center">
+                                <div class="tw-w-8 tw-h-8 tw-rounded-full tw-bg-slate-200 tw-flex tw-items-center tw-justify-center tw-text-xs tw-font-bold tw-text-slate-600 tw-mr-3">AM</div>
+                                <span class="tw-text-sm tw-font-medium tw-text-slate-700">Ana Martínez</span>
+                            </td>
+                            <td class="tw-p-4 tw-text-sm tw-text-slate-600">Diseñador UI/UX</td>
+                            <td class="tw-p-4 tw-text-sm tw-text-slate-500">24 Oct</td>
+                            <td class="tw-p-4"><span class="tw-px-3 tw-py-1 tw-rounded-full tw-text-xs tw-font-medium tw-bg-yellow-100 tw-text-yellow-700">Entrevista</span></td>
+                        </tr>
+                        <tr class="hover:tw-bg-slate-50 tw-transition">
+                            <td class="tw-p-4 tw-flex tw-items-center">
+                                <div class="tw-w-8 tw-h-8 tw-rounded-full tw-bg-blue-100 tw-flex tw-items-center tw-justify-center tw-text-xs tw-font-bold tw-text-blue-600 tw-mr-3">CR</div>
+                                <span class="tw-text-sm tw-font-medium tw-text-slate-700">Carlos Ruiz</span>
+                            </td>
+                            <td class="tw-p-4 tw-text-sm tw-text-slate-600">Dev. Frontend</td>
+                            <td class="tw-p-4 tw-text-sm tw-text-slate-500">23 Oct</td>
+                            <td class="tw-p-4"><span class="tw-px-3 tw-py-1 tw-rounded-full tw-text-xs tw-font-medium tw-bg-emerald-100 tw-text-emerald-700">Contratado</span></td>
+                        </tr>
+                        <tr class="hover:tw-bg-slate-50 tw-transition">
+                            <td class="tw-p-4 tw-flex tw-items-center">
+                                <div class="tw-w-8 tw-h-8 tw-rounded-full tw-bg-slate-200 tw-flex tw-items-center tw-justify-center tw-text-xs tw-font-bold tw-text-slate-600 tw-mr-3">LU</div>
+                                <span class="tw-text-sm tw-font-medium tw-text-slate-700">Lucía Uribe</span>
+                            </td>
+                            <td class="tw-p-4 tw-text-sm tw-text-slate-600">Gerente Ventas</td>
+                            <td class="tw-p-4 tw-text-sm tw-text-slate-500">22 Oct</td>
+                            <td class="tw-p-4"><span class="tw-px-3 tw-py-1 tw-rounded-full tw-text-xs tw-font-medium tw-bg-slate-100 tw-text-slate-600">Revisión</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Accesos Rápidos (1/3) -->
+        <div class="tw-flex tw-flex-col tw-gap-6">
+            <!-- Widget de Accesos -->
+            <div class="tw-bg-white tw-rounded-xl tw-shadow-sm tw-border tw-border-slate-100 tw-p-6">
+                <h3 class="tw-font-bold tw-text-slate-800 tw-text-lg tw-mb-4 tw-m-0">Accesos Rápidos</h3>
+                <div class="tw-grid tw-grid-cols-2 tw-gap-4">
+                    <button class="tw-flex tw-flex-col tw-items-center tw-justify-center tw-p-4 tw-bg-slate-50 tw-rounded-xl hover:tw-bg-blue-50 hover:tw-text-blue-600 tw-transition tw-border tw-border-slate-100 tw-cursor-pointer">
+                        <svg class="icon-md tw-mb-2 tw-text-slate-500" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" fill="currentColor" /></svg>
+                        <span class="tw-text-xs tw-font-medium tw-text-slate-600">Políticas</span>
+                    </button>
+                    <button class="tw-flex tw-flex-col tw-items-center tw-justify-center tw-p-4 tw-bg-slate-50 tw-rounded-xl hover:tw-bg-blue-50 hover:tw-text-blue-600 tw-transition tw-border tw-border-slate-100 tw-cursor-pointer">
+                        <svg class="icon-md tw-mb-2 tw-text-slate-500" viewBox="0 0 24 24"><path d="M4 6h18V4H4c-1.1 0-2 .9-2 2v11H0v3h14v-3H4V6zm19 2h-6c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h6c.55 0 1-.45 1-1V9c0-.55-.45-1-1-1zm-1 9h-4v-7h4v7z" fill="currentColor" /></svg>
+                        <span class="tw-text-xs tw-font-medium tw-text-slate-600">Dispositivos</span>
+                    </button>
+                    <button class="tw-flex tw-flex-col tw-items-center tw-justify-center tw-p-4 tw-bg-slate-50 tw-rounded-xl hover:tw-bg-blue-50 hover:tw-text-blue-600 tw-transition tw-border tw-border-slate-100 tw-cursor-pointer">
+                        <svg class="icon-md tw-mb-2 tw-text-slate-500" viewBox="0 0 24 24"><path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1c-1.3 0-2.4.84-2.82 2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 0c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm2 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="currentColor" /></svg>
+                        <span class="tw-text-xs tw-font-medium tw-text-slate-600">Tareas</span>
+                    </button>
+                    <button class="tw-flex tw-flex-col tw-items-center tw-justify-center tw-p-4 tw-bg-slate-50 tw-rounded-xl hover:tw-bg-blue-50 hover:tw-text-blue-600 tw-transition tw-border tw-border-slate-100 tw-cursor-pointer">
+                        <svg class="icon-md tw-mb-2 tw-text-slate-500" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" fill="currentColor" /></svg>
+                        <span class="tw-text-xs tw-font-medium tw-text-slate-600">Horas</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Banner Promocional / Aviso -->
+            <div class="tw-bg-gradient-to-r tw-from-blue-600 tw-to-indigo-600 tw-rounded-xl tw-p-6 tw-text-white tw-shadow-md">
+                <h4 class="tw-font-bold tw-text-lg tw-mb-1">Reunión General</h4>
+                <p class="tw-text-blue-100 tw-text-sm tw-mb-3">Viernes, 3:00 PM - Sala A</p>
+                <button class="tw-bg-white/20 hover:tw-bg-white/30 tw-text-white tw-px-3 tw-py-1 tw-rounded-lg tw-text-xs tw-font-semibold tw-transition tw-border-0">
+                    Agendar
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,469 @@
+﻿@model SistemaRrhhWeb.Models.VMEmpleadoIndex
+@{
+    ViewData["Title"] = "SeccionEmpleado";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>SeccionEmpleado</h1>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = { prefix: 'tw-', corePlugins: { preflight: false } }
+</script>
+
+<style>
+    .view-container {
+        font-family: 'Inter', sans-serif;
+        background-color: #f3f4f6;
+        padding: 2rem;
+        border-radius: 0.5rem;
+    }
+    /* Estilos Modal */
+    .modal {
+        display: none;
+        position: fixed;
+        z-index: 1050;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        overflow: auto;
+        background-color: rgba(0,0,0,0.5);
+        backdrop-filter: blur(3px);
+    }
+
+    .modal-content {
+        background-color: #fff;
+        margin: 2% auto;
+        padding: 0;
+        border-radius: 0.5rem;
+        width: 95%;
+        max-width: 1000px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        animation: slideDown 0.3s;
+    }
+
+    .modal-header {
+        padding: 1.5rem;
+        border-bottom: 1px solid #e5e7eb;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #f9fafb;
+        border-radius: 0.5rem 0.5rem 0 0;
+    }
+
+    .modal-body {
+        padding: 2rem;
+        max-height: 75vh;
+        overflow-y: auto;
+    }
+
+    .modal-footer {
+        padding: 1rem 1.5rem;
+        border-top: 1px solid #e5e7eb;
+        background-color: #f9fafb;
+        border-radius: 0 0 0.5rem 0.5rem;
+        text-align: right;
+    }
+
+    /* Utilidades */
+    .section-title {
+        font-size: 0.85rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: #2563eb;
+        margin-bottom: 1rem;
+        margin-top: 1.5rem;
+        border-bottom: 2px solid #eff6ff;
+        padding-bottom: 0.5rem;
+    }
+
+    .form-label {
+        display: block;
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: #374151;
+        margin-bottom: 0.25rem;
+    }
+
+    .form-input {
+        width: 100%;
+        border: 1px solid #d1d5db;
+        border-radius: 0.375rem;
+        padding: 0.5rem 0.75rem;
+        font-size: 0.875rem;
+        transition: border-color 0.15s;
+    }
+
+        .form-input:focus {
+            outline: none;
+            border-color: #2563eb;
+            ring: 2px solid #bfdbfe;
+        }
+
+    .btn-action {
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 0.25rem;
+        transition: transform 0.1s;
+    }
+
+        .btn-action:hover {
+            transform: scale(1.1);
+        }
+
+    @@keyframes slideDown {
+        from {
+            transform: translateY(-20px);
+            opacity: 0;
+        }
+
+        to {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+</style>
+
+<div class="view-container tw-w-full">
+    <div class="tw-w-full tw-bg-white tw-shadow-lg tw-rounded-xl tw-overflow-hidden">
+
+        <div class="tw-bg-blue-600 tw-p-5">
+            <h2 class="tw-text-xl tw-font-bold tw-text-white tw-m-0">Gestión de Empleados</h2>
+        </div>
+
+        <div class="tw-p-5 tw-flex tw-flex-wrap tw-items-center tw-justify-between tw-gap-4 tw-border-b tw-border-gray-100">
+            <button onclick="openModal()" class="tw-bg-green-600 tw-text-white tw-px-5 tw-py-2.5 tw-rounded-lg tw-font-medium hover:tw-bg-green-700 tw-transition tw-shadow-sm tw-border-0 tw-cursor-pointer tw-flex tw-items-center">
+                <i class="fas fa-plus tw-mr-2"></i> Nuevo Empleado
+            </button>
+
+            <form asp-action="Index" method="get" class="tw-flex tw-gap-2 tw-w-full sm:tw-w-auto">
+                <input type="text" name="busqueda" placeholder="Buscar por nombre o DNI..." class="form-input tw-w-full sm:tw-w-64" />
+                <button type="submit" class="tw-bg-blue-600 tw-text-white tw-px-4 tw-py-2 tw-rounded-lg hover:tw-bg-blue-700 tw-border-0 tw-cursor-pointer">Buscar</button>
+            </form>
+        </div>
+
+        <div class="tw-overflow-x-auto">
+            <table class="tw-min-w-full tw-divide-y tw-divide-gray-200">
+                <thead class="tw-bg-gray-50">
+                    <tr>
+                        <th class="tw-px-6 tw-py-3 tw-text-left tw-text-xs tw-font-bold tw-text-gray-500 tw-uppercase">CÓDIGO</th>
+                        <th class="tw-px-6 tw-py-3 tw-text-left tw-text-xs tw-font-bold tw-text-gray-500 tw-uppercase">EMPLEADO</th>
+                        <th class="tw-px-6 tw-py-3 tw-text-left tw-text-xs tw-font-bold tw-text-gray-500 tw-uppercase">CARGO / ÁREA</th>
+                        <th class="tw-px-6 tw-py-3 tw-text-left tw-text-xs tw-font-bold tw-text-gray-500 tw-uppercase">CONTACTO</th>
+                        <th class="tw-px-6 tw-py-3 tw-text-center tw-text-xs tw-font-bold tw-text-gray-500 tw-uppercase">ACCIONES</th>
+                    </tr>
+                </thead>
+                <tbody class="tw-bg-white tw-divide-y tw-divide-gray-100">
+                    @foreach (var item in Model.ListaEmpleados)
+                    {
+                        <tr class="hover:tw-bg-blue-50 tw-transition">
+                            <td class="tw-px-6 tw-py-4 tw-text-sm tw-font-bold tw-text-gray-800">@item.CodigoEmpleado</td>
+                            <td class="tw-px-6 tw-py-4">
+                                <div class="tw-flex tw-items-center">
+                                    <div class="tw-h-10 tw-w-10 tw-rounded-full tw-bg-blue-100 tw-flex tw-items-center tw-justify-center tw-text-blue-600 tw-font-bold tw-mr-3">
+                                        @(string.IsNullOrEmpty(item.Nombres) ? "?" : item.Nombres.Substring(0, 1))
+                                    </div>
+                                    <div>
+                                        <div class="tw-text-sm tw-font-medium tw-text-gray-900">@item.Nombres @item.ApellidoPaterno</div>
+                                        <div class="tw-text-xs tw-text-gray-500">DNI: @item.Dni</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="tw-px-6 tw-py-4">
+                                <div class="tw-text-sm tw-text-gray-900">@(item.IdCargoNavigation?.Nombre ?? "-")</div>
+                                <span class="tw-inline-flex tw-items-center tw-px-2.5 tw-py-0.5 tw-rounded-full tw-text-xs tw-font-medium tw-bg-gray-100 tw-text-gray-800">
+                                    @(item.IdDepartamentoNavigation?.Nombre ?? "-")
+                                </span>
+                            </td>
+                            <td class="tw-px-6 tw-py-4">
+                                <div class="tw-text-sm tw-text-gray-600">@item.EmailCorporativo</div>
+                                <div class="tw-text-xs tw-text-gray-500">Cel: @item.Celular</div>
+                            </td>
+                            <td class="tw-px-6 tw-py-4 tw-text-center">
+                                <div class="tw-flex tw-justify-center tw-gap-2">
+                                    <button type="button" class="btn-action tw-text-blue-500" title="Ver Detalle" onclick="verDetalle(@item.IdEmpleado)">
+                                        <i class="fas fa-eye fa-lg"></i>
+                                    </button>
+
+                                    <button type="button" class="btn-action tw-text-amber-500" title="Editar" onclick="editarEmpleado(@item.IdEmpleado)">
+                                        <i class="fas fa-pen fa-lg"></i>
+                                    </button>
+
+                                    <form asp-action="Eliminar" asp-route-id="@item.IdEmpleado" method="post" onsubmit="return confirm('¿Confirma eliminar a este empleado?');" style="display:inline;">
+                                        <button type="submit" class="btn-action tw-text-red-500" title="Eliminar">
+                                            <i class="fas fa-trash fa-lg"></i>
+                                        </button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<div id="modalRegistro" class="modal">
+    <div class="modal-content">
+        <form asp-action="Crear" method="post" id="formEmpleado">
+
+            <div class="modal-header">
+                <h3 class="tw-text-xl tw-font-bold tw-text-gray-800 tw-m-0">Registrar Nuevo Empleado</h3>
+                <button type="button" onclick="closeModal()" class="tw-text-gray-400 hover:tw-text-red-500 tw-bg-transparent tw-border-0 tw-text-2xl tw-cursor-pointer">&times;</button>
+            </div>
+
+            <div class="modal-body">
+                <input type="hidden" asp-for="NuevoEmpleado.IdEmpleado" id="txtIdEmpleado" value="0" />
+
+                <h4 class="section-title">1. Información Personal</h4>
+                <div class="tw-grid tw-grid-cols-1 md:tw-grid-cols-4 tw-gap-4">
+                    <div>
+                        <label class="form-label">Código *</label>
+                        <input asp-for="NuevoEmpleado.CodigoEmpleado" class="form-input" required placeholder="EMP-000" />
+                    </div>
+                    <div>
+                        <label class="form-label">DNI *</label>
+                        <input asp-for="NuevoEmpleado.Dni" class="form-input" required maxlength="8" />
+                    </div>
+                    <div class="md:tw-col-span-2">
+                        <label class="form-label">Nombres *</label>
+                        <input asp-for="NuevoEmpleado.Nombres" class="form-input" required />
+                    </div>
+                    <div>
+                        <label class="form-label">Apellido Paterno *</label>
+                        <input asp-for="NuevoEmpleado.ApellidoPaterno" class="form-input" required />
+                    </div>
+                    <div>
+                        <label class="form-label">Apellido Materno *</label>
+                        <input asp-for="NuevoEmpleado.ApellidoMaterno" class="form-input" required />
+                    </div>
+                    <div>
+                        <label class="form-label">F. Nacimiento *</label>
+                        <input asp-for="NuevoEmpleado.FechaNacimiento" type="date" class="form-input" required />
+                    </div>
+                    <div>
+                        <label class="form-label">Género *</label>
+                        <select asp-for="NuevoEmpleado.Genero" asp-items="ViewBag.Generos" class="form-input" required>
+                            <option value="">Seleccione...</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="form-label">Estado Civil *</label>
+                        <select asp-for="NuevoEmpleado.EstadoCivil" asp-items="ViewBag.EstadosCiviles" class="form-input" required>
+                            <option value="">Seleccione...</option>
+                        </select>
+                    </div>
+                </div>
+
+                <h4 class="section-title">2. Ubicación y Domicilio</h4>
+                <div class="tw-grid tw-grid-cols-1 md:tw-grid-cols-3 tw-gap-4">
+                    <div class="md:tw-col-span-3">
+                        <label class="form-label">Dirección</label>
+                        <input asp-for="NuevoEmpleado.Direccion" class="form-input" placeholder="Av. Principal 123..." />
+                    </div>
+                    <div>
+                        <label class="form-label">Departamento</label>
+                        <input asp-for="NuevoEmpleado.DepartamentoUbicacion" class="form-input" />
+                    </div>
+                    <div>
+                        <label class="form-label">Provincia</label>
+                        <input asp-for="NuevoEmpleado.Provincia" class="form-input" />
+                    </div>
+                    <div>
+                        <label class="form-label">Distrito</label>
+                        <input asp-for="NuevoEmpleado.Distrito" class="form-input" />
+                    </div>
+                </div>
+
+                <h4 class="section-title">3. Información de Contacto</h4>
+                <div class="tw-grid tw-grid-cols-1 md:tw-grid-cols-2 tw-gap-4">
+                    <div>
+                        <label class="form-label">Celular</label>
+                        <input asp-for="NuevoEmpleado.Celular" class="form-input" />
+                    </div>
+                    <div>
+                        <label class="form-label">Teléfono Fijo</label>
+                        <input asp-for="NuevoEmpleado.Telefono" class="form-input" />
+                    </div>
+                    <div>
+                        <label class="form-label">Email Personal</label>
+                        <input asp-for="NuevoEmpleado.EmailPersonal" type="email" class="form-input" />
+                    </div>
+                    <div>
+                        <label class="form-label">Email Corporativo</label>
+                        <input asp-for="NuevoEmpleado.EmailCorporativo" type="email" class="form-input" />
+                    </div>
+                </div>
+
+                <h4 class="section-title">4. Datos Laborales</h4>
+                <div class="tw-grid tw-grid-cols-1 md:tw-grid-cols-3 tw-gap-4">
+                    <div>
+                        <label class="form-label">Área / Departamento *</label>
+                        <select asp-for="NuevoEmpleado.IdDepartamento" asp-items="ViewBag.Departamentos" class="form-input" required>
+                            <option value="">Seleccione Área...</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="form-label">Cargo *</label>
+                        <select asp-for="NuevoEmpleado.IdCargo" asp-items="ViewBag.Cargos" class="form-input" required>
+                            <option value="">Seleccione Cargo...</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="form-label">Fecha Ingreso *</label>
+                        <input asp-for="NuevoEmpleado.FechaIngreso" type="date" class="form-input" required />
+                    </div>
+                    <div>
+                        <label class="form-label">Tipo Contrato *</label>
+                        <select asp-for="NuevoEmpleado.TipoContrato" asp-items="ViewBag.TiposContrato" class="form-input" required>
+                            <option value="">Seleccione...</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="form-label">Régimen Laboral *</label>
+                        <select asp-for="NuevoEmpleado.RegimenLaboral" asp-items="ViewBag.Regimenes" class="form-input" required>
+                            <option value="">Seleccione...</option>
+                        </select>
+                    </div>
+                </div>
+
+                <h4 class="section-title">5. Datos Bancarios (Nómina)</h4>
+                <div class="tw-grid tw-grid-cols-1 md:tw-grid-cols-2 tw-gap-4">
+                    <div>
+                        <label class="form-label">Banco</label>
+                        <input asp-for="NuevoEmpleado.Banco" class="form-input" placeholder="Ej: BCP, Interbank" />
+                    </div>
+                    <div>
+                        <label class="form-label">Tipo Cuenta</label>
+                        <select asp-for="NuevoEmpleado.TipoCuenta" asp-items="ViewBag.TiposCuenta" class="form-input">
+                            <option value="">Seleccione...</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="form-label">Número de Cuenta</label>
+                        <input asp-for="NuevoEmpleado.NumeroCuenta" class="form-input" />
+                    </div>
+                    <div>
+                        <label class="form-label">CCI</label>
+                        <input asp-for="NuevoEmpleado.Cci" class="form-input" maxlength="20" />
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" onclick="closeModal()" class="tw-bg-gray-200 tw-text-gray-700 tw-px-5 tw-py-2 tw-rounded-lg tw-mr-2 tw-font-medium hover:tw-bg-gray-300 tw-border-0 tw-cursor-pointer">Cancelar</button>
+                <button type="submit" class="tw-bg-blue-600 tw-text-white tw-px-6 tw-py-2 tw-rounded-lg tw-font-medium hover:tw-bg-blue-700 tw-border-0 tw-cursor-pointer">Guardar Empleado</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+    const modal = document.getElementById("modalRegistro");
+    const form = document.getElementById("formEmpleado");
+    const tituloModal = document.querySelector(".modal-header h3");
+    const btnGuardar = document.querySelector(".modal-footer button[type='submit']");
+    const btnCancelar = document.querySelector(".modal-footer button[type='button']");
+
+    // --- FUNCIONES BASE ---
+    function limpiarFormulario() {
+        form.reset();
+        document.getElementById("txtIdEmpleado").value = "0";
+
+        const inputs = form.querySelectorAll("input, select");
+        inputs.forEach(input => input.disabled = false);
+
+        tituloModal.textContent = "Registrar Nuevo Empleado";
+        btnGuardar.textContent = "Guardar Empleado";
+        btnGuardar.style.display = "inline-block";
+        btnCancelar.textContent = "Cancelar";
+        form.action = '@Url.Action("Crear", "Empleado")';
+    }
+
+    function openModal() {
+        limpiarFormulario();
+        modal.style.display = "block";
+        document.body.style.overflow = "hidden";
+    }
+
+    function closeModal() {
+        modal.style.display = "none";
+        document.body.style.overflow = "auto";
+    }
+
+    // --- LÓGICA DE CARGA ---
+    function cargarDatosEmpleado(id, esEdicion) {
+        limpiarFormulario();
+
+        fetch(`@Url.Action("Obtener", "Empleado")?id=${id}`)
+            .then(response => response.json())
+            .then(res => {
+                if (res.success) {
+                    const data = res.data;
+
+                    // Asignación directa usando los IDs generados por asp-for (NuevoEmpleado_Propiedad)
+                    document.getElementById("txtIdEmpleado").value = data.idEmpleado;
+                    document.getElementById("NuevoEmpleado_CodigoEmpleado").value = data.codigoEmpleado;
+                    document.getElementById("NuevoEmpleado_Dni").value = data.dni;
+                    document.getElementById("NuevoEmpleado_Nombres").value = data.nombres;
+                    document.getElementById("NuevoEmpleado_ApellidoPaterno").value = data.apellidoPaterno;
+                    document.getElementById("NuevoEmpleado_ApellidoMaterno").value = data.apellidoMaterno;
+                    document.getElementById("NuevoEmpleado_FechaNacimiento").value = res.fechaNacimiento;
+                    document.getElementById("NuevoEmpleado_Genero").value = data.genero;
+                    document.getElementById("NuevoEmpleado_EstadoCivil").value = data.estadoCivil;
+
+                    document.getElementById("NuevoEmpleado_Direccion").value = data.direccion;
+                    document.getElementById("NuevoEmpleado_DepartamentoUbicacion").value = data.departamentoUbicacion;
+                    document.getElementById("NuevoEmpleado_Provincia").value = data.provincia;
+                    document.getElementById("NuevoEmpleado_Distrito").value = data.distrito;
+
+                    document.getElementById("NuevoEmpleado_Celular").value = data.celular;
+                    document.getElementById("NuevoEmpleado_Telefono").value = data.telefono;
+                    document.getElementById("NuevoEmpleado_EmailPersonal").value = data.emailPersonal;
+                    document.getElementById("NuevoEmpleado_EmailCorporativo").value = data.emailCorporativo;
+
+                    document.getElementById("NuevoEmpleado_IdDepartamento").value = data.idDepartamento;
+                    document.getElementById("NuevoEmpleado_IdCargo").value = data.idCargo;
+                    document.getElementById("NuevoEmpleado_FechaIngreso").value = res.fechaIngreso;
+                    document.getElementById("NuevoEmpleado_TipoContrato").value = data.tipoContrato;
+                    document.getElementById("NuevoEmpleado_RegimenLaboral").value = data.regimenLaboral;
+
+                    document.getElementById("NuevoEmpleado_Banco").value = data.banco;
+                    document.getElementById("NuevoEmpleado_TipoCuenta").value = data.tipoCuenta;
+                    document.getElementById("NuevoEmpleado_NumeroCuenta").value = data.numeroCuenta;
+                    document.getElementById("NuevoEmpleado_Cci").value = data.cci;
+
+                    if (esEdicion) {
+                        tituloModal.textContent = "Editar Empleado";
+                        btnGuardar.textContent = "Guardar Cambios";
+                        form.action = '@Url.Action("Editar", "Empleado")';
+                    } else {
+                        tituloModal.textContent = "Detalle del Empleado";
+                        btnGuardar.style.display = "none";
+                        btnCancelar.textContent = "Cerrar";
+                        const inputs = form.querySelectorAll("input, select");
+                        inputs.forEach(input => input.disabled = true);
+                    }
+
+                    modal.style.display = "block";
+                    document.body.style.overflow = "hidden";
+                } else {
+                    alert("Error al cargar: " + res.message);
+                }
+            })
+            .catch(err => console.error(err));
+    }
+
+    // --- LLAMADAS PÚBLICAS ---
+    function editarEmpleado(id) { cargarDatosEmpleado(id, true); }
+    function verDetalle(id) { cargarDatosEmpleado(id, false); }
+
+    // --- EVENTOS ---
+    document.addEventListener('keydown', function(event) { if(event.key === "Escape") closeModal(); });
+    window.onclick = function(event) { if (event.target == modal) closeModal(); }
+</script>

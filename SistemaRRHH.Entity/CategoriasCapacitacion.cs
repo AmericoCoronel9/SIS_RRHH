@@ -15,3 +15,4 @@ public partial class CategoriasCapacitacion
 
     public virtual ICollection<Capacitacione> Capacitaciones { get; set; } = new List<Capacitacione>();
 }
+ 

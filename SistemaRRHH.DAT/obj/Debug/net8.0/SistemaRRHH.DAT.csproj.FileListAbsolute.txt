@@ -13,3 +13,4 @@ C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\
 C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\bin\Debug\net8.0\SistemaRRHH.Entity.pdb
 C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\obj\Debug\net8.0\SistemaRRHH.DAT.csproj.AssemblyReference.cache
 C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\obj\Debug\net8.0\SistemaR.5507CAAB.Up2Date
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.DAT\obj\Debug\net8.0\SistemaRRHH.DAT.sourcelink.json

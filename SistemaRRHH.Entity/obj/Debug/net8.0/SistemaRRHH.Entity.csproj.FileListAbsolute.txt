@@ -12,3 +12,4 @@ C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.Enti
 C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.Entity\bin\Debug\net8.0\SistemaRRHH.Entity.runtimeconfig.json
 C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.Entity\obj\Debug\net8.0\SistemaRRHH.Entity.csproj.AssemblyReference.cache
 C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.Entity\obj\Debug\net8.0\SistemaRRHH.Entity.genruntimeconfig.cache
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.Entity\obj\Debug\net8.0\SistemaRRHH.Entity.sourcelink.json

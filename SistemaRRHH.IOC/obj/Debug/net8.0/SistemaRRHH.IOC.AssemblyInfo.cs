@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SistemaRRHH.IOC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c297c7cc04d9f65352ad4d7dbaabe02df0401f83")]
 [assembly: System.Reflection.AssemblyProductAttribute("SistemaRRHH.IOC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SistemaRRHH.IOC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

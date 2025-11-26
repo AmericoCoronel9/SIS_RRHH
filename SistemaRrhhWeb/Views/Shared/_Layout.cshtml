@@ -17,7 +17,7 @@
     <link href="~/css/sb-admin-2.css" rel="stylesheet">
     <link href="~/vendor/toastr/toastr.min.css" rel="stylesheet">
     <link href="~/vendor/sweetalert/sweetalert.css" rel="stylesheet">
-    await RenderSectionAsync("Estilos", required: false)
+    @await RenderSectionAsync("Estilos", required: false)
 </head>
   <body id="page-top">
 
@@ -40,7 +40,7 @@
 
             <!-- Nav Item - Dashboard -->
             <li class="nav-item">
-                <a class="nav-link" href="index.html">
+                <a class="nav-link" href="@Url.Action("dashboard","Dashboard")">
                     <i class="fas fa-fw fa-tachometer-alt"></i>
                     <span>Dashboard</span>
                 </a>
@@ -55,48 +55,146 @@
                 <div id="collapseAdministracion" class="collapse" data-parent="#accordionSidebar">
                     <div class="bg-white py-2 collapse-inner rounded">
                         <a class="collapse-item" href="usuarios.html">Usuarios</a>
-                        <a class="collapse-item" href="negocio.html">Negocio</a>
+                        <a class="collapse-item" href="negocio.html">Roles</a>
+                        <a class="collapse-item" href="negocio.html">Permisos</a>
+                        <a class="collapse-item" href="negocio.html">Configuracion</a>
+                        <a class="collapse-item" href="negocio.html">Auditoria</a>
                     </div>
                 </div>
             </li>
 
             <!-- Nav Item - Inventario Collapse Menu -->
             <li class="nav-item">
-                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseInventario">
+                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapsePersonal">
                     <i class="fas fa-fw fa-clipboard-list"></i>
-                    <span>Inventario</span>
+                    <span>Personal</span>
                 </a>
-                <div id="collapseInventario" class="collapse" data-parent="#accordionSidebar">
+                <div id="collapsePersonal" class="collapse" data-parent="#accordionSidebar">
                     <div class="bg-white py-2 collapse-inner rounded">
-                        <a class="collapse-item" href="categorias.html">Categorias</a>
-                        <a class="collapse-item" href="productos.html">Productos</a>
+                        <a class="collapse-item" href="@Url.Action("Index","Empleado")">Empleado</a>
+                        <a class="collapse-item" href="productos.html">Departamentos</a>
+                        <a class="collapse-item" href="productos.html">Cargos</a>
+                        <a class="collapse-item" href="productos.html">Contactos emergencia</a>
+                        <a class="collapse-item" href="productos.html">Historial Laboral</a>
                     </div>
                 </div>
             </li>
 
             <!-- Nav Item - Venta Collapse Menu -->
             <li class="nav-item">
-                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseVenta">
+                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseNomina">
                     <i class="fas fa-fw fa-tags"></i>
-                    <span>Ventas</span>
+                    <span>Nomina</span>
                 </a>
-                <div id="collapseVenta" class="collapse" data-parent="#accordionSidebar">
+                <div id="collapseNomina" class="collapse" data-parent="#accordionSidebar">
                     <div class="bg-white py-2 collapse-inner rounded">
-                        <a class="collapse-item" href="nueva_venta.html">Nueva Venta</a>
-                        <a class="collapse-item" href="historial_venta.html">Historial Venta</a>
+                        <a class="collapse-item" href="historial_venta.html">Procesar Nomina</a>
+                        <a class="collapse-item" href="historial_venta.html">Periodo de nomina</a>
+                        <a class="collapse-item" href="historial_venta.html">Conceptos</a>
+                        <a class="collapse-item" href="historial_venta.html">Detalles de pago</a>
+                        <a class="collapse-item" href="historial_venta.html">Boletas de Pago</a>
+
                     </div>
                 </div>
             </li>
 
             <!-- Nav Item - Reportes Collapse Menu -->
             <li class="nav-item">
-                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseReportes">
+                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseAsistencia">
+                    <i class="fas fa-paste"></i>
+                    <span>Asistencia</span>
+                </a>
+                <div id="collapseAsistencia" class="collapse" data-parent="#accordionSidebar">
+                    <div class="bg-white py-2 collapse-inner rounded">
+                        <a class="collapse-item" href="reporte_venta.html">Registro Diario</a>
+                        <a class="collapse-item" href="reporte_venta.html">Horarios</a>
+                        <a class="collapse-item" href="reporte_venta.html">Asignacion de Horarios</a>
+                        <a class="collapse-item" href="reporte_venta.html">Ausencia</a>
+                        <a class="collapse-item" href="reporte_venta.html">Reportes de Tardanzas</a>
+                    </div>
+                </div>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseVacaciones">
                     <i class="fas fa-fw fa-chart-area"></i>
+                    <span>Vacaciones</span>
+                </a>
+                <div id="collapseVacaciones" class="collapse" data-parent="#accordionSidebar">
+                    <div class="bg-white py-2 collapse-inner rounded">
+                        <a class="collapse-item" href="reporte_venta.html">Solicitud de Vacaciones</a>
+                        <a class="collapse-item" href="reporte_venta.html">Control de vacaciones</a>
+                        <a class="collapse-item" href="reporte_venta.html">Permisos Laborales</a>
+                        <a class="collapse-item" href="reporte_venta.html">Historial</a>
+                    </div>
+                </div>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseBeneficios">
+                    <i class="fas fa-thumbs-up"></i>
+                    <span>Beneficios</span>
+                </a>
+                <div id="collapseBeneficios" class="collapse" data-parent="#accordionSidebar">
+                    <div class="bg-white py-2 collapse-inner rounded">
+                        <a class="collapse-item" href="reporte_venta.html">Tipos de Seguro</a>
+                        <a class="collapse-item" href="reporte_venta.html">Seguros de Empleados</a>
+                        <a class="collapse-item" href="reporte_venta.html">Tipos de Beneficios</a>
+                        <a class="collapse-item" href="reporte_venta.html">Beneficios asignados</a>
+                    </div>
+                </div>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseReclutamiento">
+                    <i class="fas fa-user-plus"></i>
+                    <span>Reclutamiento</span>
+                </a>
+                <div id="collapseReclutamiento" class="collapse" data-parent="#accordionSidebar">
+                    <div class="bg-white py-2 collapse-inner rounded">
+                        <a class="collapse-item" href="reporte_venta.html">Convocatorias</a>
+                        <a class="collapse-item" href="reporte_venta.html">Postulantes</a>
+                        <a class="collapse-item" href="reporte_venta.html">Entrevistas</a>
+                        
+                    </div>
+                </div>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseDesempeño">
+                    <i class="fas fa-poll"></i>
+                    <span>Desempeños</span>
+                </a>
+                <div id="collapseDesempeño" class="collapse" data-parent="#accordionSidebar">
+                    <div class="bg-white py-2 collapse-inner rounded">
+                        <a class="collapse-item" href="reporte_venta.html">Periodo de Evaluacion</a>
+                        <a class="collapse-item" href="reporte_venta.html">Competencias</a>
+                        <a class="collapse-item" href="reporte_venta.html">Objetivos</a>
+                        <a class="collapse-item" href="reporte_venta.html">Evaluaciones</a>
+                        <a class="collapse-item" href="reporte_venta.html">Seguimientos</a>
+                        <a class="collapse-item" href="reporte_venta.html">Planes de Desarrollo</a>
+                    </div>
+                </div>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseIncidencias">
+                    <i class="fas fa-info"></i>
+                    <span>Incidencias</span>
+                </a>
+                <div id="collapseIncidencias" class="collapse" data-parent="#accordionSidebar">
+                    <div class="bg-white py-2 collapse-inner rounded">
+                        <a class="collapse-item" href="reporte_venta.html">Tipos de Incidencias</a>
+                        <a class="collapse-item" href="reporte_venta.html">Registras Incidencia</a>
+                        <a class="collapse-item" href="reporte_venta.html">Evaluaciones</a>
+                        <a class="collapse-item" href="reporte_venta.html">Sanciones</a>
+                        <a class="collapse-item" href="reporte_venta.html">Historial Diciplinario</a>
+                    </div>
+                </div>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseReportes">
+                    <i class="fas fa-print"></i>
                     <span>Reportes</span>
                 </a>
                 <div id="collapseReportes" class="collapse" data-parent="#accordionSidebar">
                     <div class="bg-white py-2 collapse-inner rounded">
-                        <a class="collapse-item" href="reporte_venta.html">Reporte de Ventas</a>
+                        <a class="collapse-item" href="reporte_venta.html">Reportes</a>
                     </div>
                 </div>
             </li>

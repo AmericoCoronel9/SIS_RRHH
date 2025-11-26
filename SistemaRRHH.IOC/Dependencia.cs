@@ -7,10 +7,10 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using SistemaRRHH.DAT.DBContext;
 using Microsoft.EntityFrameworkCore;
-//using SistemaRRHH.DAT.Implementacion;
-//using SistemaRRHH.DAT.Interfaces;
-//using SistemaRRHH.DLL.Implementacion;
-//using SistemaRRHH.DLL.Interfaces;
+using SistemaRRHH.DAT.Implementacion;
+using SistemaRRHH.DAT.Interfaces;
+using SistemaRRHH.BLL.Implementacion;
+using SistemaRRHH.BLL.Interfaces;
 
 namespace SistemaRRHH.IOC
 {
@@ -18,10 +18,21 @@ namespace SistemaRRHH.IOC
     {
         public static void InyectarDependencia(this IServiceCollection services ,IConfiguration configuration)
         {
+            // 1. Configuración de la Base de Datos
             services.AddDbContext<SisRrhhPónponpuriContext>(options =>
             {
                 options.UseSqlServer(configuration.GetConnectionString("CadenaSQL"));
             });
+
+            // 2. Inyección del Repositorio Genérico
+            // Nota: Al usar <T>, se usa typeof() para decirle que acepte cualquier clase.
+            services.AddScoped(typeof(IGenericRepository<>), typeof(GenericRepository<>));
+
+            // 3. Inyección de Repositorios Específicos
+            services.AddScoped<IEmpleadoRepository, EmpleadoRepository>();
+
+            // 4. Inyección de Servicios (Lógica de Negocio)
+            services.AddScoped<IEmpleadoService, EmpleadoService>();
         }
     }
 }

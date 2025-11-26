@@ -17,3 +17,4 @@ C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.IOC\
 C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.IOC\bin\Debug\net8.0\SistemaRRHH.DAT.pdb
 C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.IOC\bin\Debug\net8.0\SistemaRRHH.Entity.pdb
 C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.IOC\obj\Debug\net8.0\SistemaR.CD6ACEEB.Up2Date
+C:\Users\Coronel\Desktop\SISTEMA_PUNPUPURIN\SolucionSistemaRRhh\SistemaRRHH.IOC\obj\Debug\net8.0\SistemaRRHH.IOC.sourcelink.json
