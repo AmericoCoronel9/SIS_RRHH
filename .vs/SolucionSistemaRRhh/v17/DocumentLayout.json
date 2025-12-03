@@ -3,88 +3,236 @@
   "WorkspaceRootPath": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\implementacion\\historialrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\implementacion\\historialrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\implementacion\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\implementacion\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\models\\vmempleadoindex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\models\\vmempleadoindex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\interfaces\\icargoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\interfaces\\icargoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AF0663E5-BB85-4D89-BCAE-9C0BAF40701C}|SistemaRRHH.IOC\\SistemaRRHH.IOC.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.ioc\\dependencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF0663E5-BB85-4D89-BCAE-9C0BAF40701C}|SistemaRRHH.IOC\\SistemaRRHH.IOC.csproj|solutionrelative:sistemarrhh.ioc\\dependencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\interfaces\\icontactoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\interfaces\\icontactoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\implementacion\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\implementacion\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\implementacion\\empleadorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\implementacion\\empleadorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\interfaces\\iempleadorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\interfaces\\iempleadorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\interfaces\\iempleadorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\interfaces\\iempleadorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\implementacion\\empleadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\implementacion\\empleadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\interfaces\\idepartamentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\interfaces\\idepartamentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\interfaces\\iempleadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\interfaces\\iempleadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\dbcontext\\sisrrhhp\u00F3nponpuricontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\dbcontext\\sisrrhhp\u00F3nponpuricontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\interfaces\\ihistorialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\interfaces\\ihistorialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\sistemarrhh.dat.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\sistemarrhh.dat.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+      "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\interfaces\\ihorarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\interfaces\\ihorarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\sistemarrhh.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\sistemarrhh.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\interfaces\\iusuarioservic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\interfaces\\iusuarioservic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C0F7E9B-6928-49EF-B656-0367FB643EBF}|SistemaRRHH.Entity\\SistemaRRHH.Entity.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.entity\\asistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C0F7E9B-6928-49EF-B656-0367FB643EBF}|SistemaRRHH.Entity\\SistemaRRHH.Entity.csproj|solutionrelative:sistemarrhh.entity\\asistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\implementacion\\asistenciaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\implementacion\\asistenciaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C0F7E9B-6928-49EF-B656-0367FB643EBF}|SistemaRRHH.Entity\\SistemaRRHH.Entity.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.entity\\comunicadosempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C0F7E9B-6928-49EF-B656-0367FB643EBF}|SistemaRRHH.Entity\\SistemaRRHH.Entity.csproj|solutionrelative:sistemarrhh.entity\\comunicadosempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\implementacion\\cargoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\implementacion\\cargoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\implementacion\\contactoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\implementacion\\contactoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\implementacion\\departamentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\implementacion\\departamentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\implementacion\\empleadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\implementacion\\empleadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\implementacion\\horarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\implementacion\\horarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\implementacion\\pagonomina2service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\implementacion\\pagonomina2service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\implementacion\\pagonomina2repositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\implementacion\\pagonomina2repositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\interfaces\\iempleadorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\interfaces\\iempleadorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\interfaces\\idepartamentorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\interfaces\\idepartamentorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\interfaces\\icargorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\interfaces\\icargorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\interfaces\\icontactorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\interfaces\\icontactorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\interfaces\\iempleadorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\interfaces\\iempleadorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\interfaces\\ihistorialrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\interfaces\\ihistorialrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\interfaces\\ihorariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\interfaces\\ihorariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\pagonomina2\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\pagonomina2\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\horario\\seccionhorario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\horario\\seccionhorario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\controllers\\pagonomina2controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\controllers\\pagonomina2controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\models\\vmpagonomina2master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\models\\vmpagonomina2master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF0663E5-BB85-4D89-BCAE-9C0BAF40701C}|SistemaRRHH.IOC\\SistemaRRHH.IOC.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.ioc\\dependencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF0663E5-BB85-4D89-BCAE-9C0BAF40701C}|SistemaRRHH.IOC\\SistemaRRHH.IOC.csproj|solutionrelative:sistemarrhh.ioc\\dependencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\models\\vmcargoindex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\models\\vmcargoindex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AF0663E5-BB85-4D89-BCAE-9C0BAF40701C}|SistemaRRHH.IOC\\SistemaRRHH.IOC.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.ioc\\sistemarrhh.ioc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{AF0663E5-BB85-4D89-BCAE-9C0BAF40701C}|SistemaRRHH.IOC\\SistemaRRHH.IOC.csproj|solutionrelative:sistemarrhh.ioc\\sistemarrhh.ioc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\dashboard\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\dashboard\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\asistencia\\seccionasistencia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\asistencia\\seccionasistencia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\controllers\\asistenciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\controllers\\asistenciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\sistemarrhh.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\sistemarrhh.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\implementacion\\asistenciarepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\implementacion\\asistenciarepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\controllers\\horariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\controllers\\horariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\implementacion\\horariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\implementacion\\horariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\dbcontext\\sisrrhhp\u00F3nponpuricontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\dbcontext\\sisrrhhp\u00F3nponpuricontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\controllers\\historialcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\controllers\\historialcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+      "AbsoluteMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.bll\\implementacion\\historialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5735AF89-92C9-48BE-8323-865C0CC3072E}|SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj|solutionrelative:sistemarrhh.bll\\implementacion\\historialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\wwwroot\\css\\sb-admin-2.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\wwwroot\\css\\sb-admin-2.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\models\\vmhistorialindex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\models\\vmhistorialindex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\models\\vmempleadoindex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\models\\vmempleadoindex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\models\\vmdepartamentoindex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\models\\vmdepartamentoindex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\models\\vmcontactoindex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\models\\vmcontactoindex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\implementacion\\departamentorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\implementacion\\departamentorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\controllers\\contactocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\controllers\\contactocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\controllers\\departamentocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\controllers\\departamentocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\controllers\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\controllers\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\controllers\\cargocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\controllers\\cargocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\implementacion\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\implementacion\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\historial\\seccionhistorial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\historial\\seccionhistorial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -95,8 +243,68 @@
       "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\contacto\\seccioncontacto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\contacto\\seccioncontacto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\implementacion\\contactorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\implementacion\\contactorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\implementacion\\cargorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\implementacion\\cargorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\cargo\\seccioncargo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\cargo\\seccioncargo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\acceso\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\acceso\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\departamento\\departamento.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\departamento\\departamento.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\implementacion\\empleadorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\implementacion\\empleadorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.dat\\sistemarrhh.dat.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5638FA95-401B-48F0-A064-D32908B9F2EE}|SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj|solutionrelative:sistemarrhh.dat\\sistemarrhh.dat.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C0F7E9B-6928-49EF-B656-0367FB643EBF}|SistemaRRHH.Entity\\SistemaRRHH.Entity.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.entity\\asistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C0F7E9B-6928-49EF-B656-0367FB643EBF}|SistemaRRHH.Entity\\SistemaRRHH.Entity.csproj|solutionrelative:sistemarrhh.entity\\asistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C0F7E9B-6928-49EF-B656-0367FB643EBF}|SistemaRRHH.Entity\\SistemaRRHH.Entity.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhh.entity\\comunicadosempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C0F7E9B-6928-49EF-B656-0367FB643EBF}|SistemaRRHH.Entity\\SistemaRRHH.Entity.csproj|solutionrelative:sistemarrhh.entity\\comunicadosempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\views\\dashboard\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\views\\dashboard\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|c:\\users\\coronel\\desktop\\sistema_punpupurin\\solucionsistemarrhh\\sistemarrhhweb\\wwwroot\\css\\sb-admin-2.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{235C7B59-C814-45D3-8A08-95C88314B7E1}|SistemaRrhhWeb\\SistemaRrhhWeb.csproj|solutionrelative:sistemarrhhweb\\wwwroot\\css\\sb-admin-2.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -106,7 +314,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -122,124 +330,72 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Program.cs",
-              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Program.cs",
-              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Program.cs",
-              "RelativeToolTip": "SistemaRrhhWeb\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "IDepartamentoService.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Interfaces\\IDepartamentoService.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.BLL\\Interfaces\\IDepartamentoService.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Interfaces\\IDepartamentoService.cs",
+              "RelativeToolTip": "SistemaRRHH.BLL\\Interfaces\\IDepartamentoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-25T22:12:34.511Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "VMEmpleadoIndex.cs",
-              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Models\\VMEmpleadoIndex.cs",
-              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Models\\VMEmpleadoIndex.cs",
-              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Models\\VMEmpleadoIndex.cs",
-              "RelativeToolTip": "SistemaRrhhWeb\\Models\\VMEmpleadoIndex.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T20:40:01.829Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "SistemaRrhhWeb\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-25T22:21:02.779Z",
+              "WhenOpened": "2025-12-02T19:55:15.595Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Dependencia.cs",
-              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.IOC\\Dependencia.cs",
-              "RelativeDocumentMoniker": "SistemaRRHH.IOC\\Dependencia.cs",
-              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.IOC\\Dependencia.cs",
-              "RelativeToolTip": "SistemaRRHH.IOC\\Dependencia.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAhAAAAAAAAAA==",
+              "Title": "IContactoService.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Interfaces\\IContactoService.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.BLL\\Interfaces\\IContactoService.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Interfaces\\IContactoService.cs",
+              "RelativeToolTip": "SistemaRRHH.BLL\\Interfaces\\IContactoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-25T22:02:09.996Z",
+              "WhenOpened": "2025-12-03T03:53:26.144Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "GenericRepository.cs",
-              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\GenericRepository.cs",
-              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Implementacion\\GenericRepository.cs",
-              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\GenericRepository.cs",
-              "RelativeToolTip": "SistemaRRHH.DAT\\Implementacion\\GenericRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAAFAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "ICargoService.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Interfaces\\ICargoService.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.BLL\\Interfaces\\ICargoService.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Interfaces\\ICargoService.cs",
+              "RelativeToolTip": "SistemaRRHH.BLL\\Interfaces\\ICargoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T19:49:59.678Z",
+              "WhenOpened": "2025-12-02T23:27:46.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.BLL\\Implementacion\\UsuarioService.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\UsuarioService.cs",
+              "RelativeToolTip": "SistemaRRHH.BLL\\Implementacion\\UsuarioService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:14:10.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HistorialRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\HistorialRepository.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Implementacion\\HistorialRepository.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\HistorialRepository.cs",
+              "RelativeToolTip": "SistemaRRHH.DAT\\Implementacion\\HistorialRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T00:22:28.764Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "EmpleadoRepository.cs",
-              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\EmpleadoRepository.cs",
-              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Implementacion\\EmpleadoRepository.cs",
-              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\EmpleadoRepository.cs",
-              "RelativeToolTip": "SistemaRRHH.DAT\\Implementacion\\EmpleadoRepository.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T19:56:43.524Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "IEmpleadoRepository.cs",
-              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Interfaces\\IEmpleadoRepository.cs",
-              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Interfaces\\IEmpleadoRepository.cs",
-              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Interfaces\\IEmpleadoRepository.cs",
-              "RelativeToolTip": "SistemaRRHH.DAT\\Interfaces\\IEmpleadoRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T19:55:47.218Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "IEmpleadoRepositorio.cs",
-              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Interfaces\\IEmpleadoRepositorio.cs",
-              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Interfaces\\IEmpleadoRepositorio.cs",
-              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Interfaces\\IEmpleadoRepositorio.cs",
-              "RelativeToolTip": "SistemaRRHH.DAT\\Interfaces\\IEmpleadoRepositorio.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T15:33:27.361Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "EmpleadoService.cs",
-              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\EmpleadoService.cs",
-              "RelativeDocumentMoniker": "SistemaRRHH.BLL\\Implementacion\\EmpleadoService.cs",
-              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\EmpleadoService.cs",
-              "RelativeToolTip": "SistemaRRHH.BLL\\Implementacion\\EmpleadoService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T20:04:39.925Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
               "Title": "IEmpleadoService.cs",
               "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Interfaces\\IEmpleadoService.cs",
               "RelativeDocumentMoniker": "SistemaRRHH.BLL\\Interfaces\\IEmpleadoService.cs",
@@ -252,97 +408,478 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IHistorialService.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Interfaces\\IHistorialService.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.BLL\\Interfaces\\IHistorialService.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Interfaces\\IHistorialService.cs",
+              "RelativeToolTip": "SistemaRRHH.BLL\\Interfaces\\IHistorialService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T00:23:53.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IHorarioService.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Interfaces\\IHorarioService.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.BLL\\Interfaces\\IHorarioService.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Interfaces\\IHorarioService.cs",
+              "RelativeToolTip": "SistemaRRHH.BLL\\Interfaces\\IHorarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:19:36.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IUsuarioServic.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Interfaces\\IUsuarioServic.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.BLL\\Interfaces\\IUsuarioServic.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Interfaces\\IUsuarioServic.cs",
+              "RelativeToolTip": "SistemaRRHH.BLL\\Interfaces\\IUsuarioServic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:12:48.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AsistenciaService.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\AsistenciaService.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.BLL\\Implementacion\\AsistenciaService.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\AsistenciaService.cs",
+              "RelativeToolTip": "SistemaRRHH.BLL\\Implementacion\\AsistenciaService.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAswI8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:54:18.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CargoService.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\CargoService.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.BLL\\Implementacion\\CargoService.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\CargoService.cs",
+              "RelativeToolTip": "SistemaRRHH.BLL\\Implementacion\\CargoService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T23:28:19.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ContactoService.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\ContactoService.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.BLL\\Implementacion\\ContactoService.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\ContactoService.cs",
+              "RelativeToolTip": "SistemaRRHH.BLL\\Implementacion\\ContactoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T23:52:54.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "SistemaRRHH.BLL",
+              "Title": "DepartamentoService.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\DepartamentoService.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.BLL\\Implementacion\\DepartamentoService.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\DepartamentoService.cs",
+              "RelativeToolTip": "SistemaRRHH.BLL\\Implementacion\\DepartamentoService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T19:55:57.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmpleadoService.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\EmpleadoService.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.BLL\\Implementacion\\EmpleadoService.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\EmpleadoService.cs",
+              "RelativeToolTip": "SistemaRRHH.BLL\\Implementacion\\EmpleadoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T20:04:39.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HorarioService.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\HorarioService.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.BLL\\Implementacion\\HorarioService.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\HorarioService.cs",
+              "RelativeToolTip": "SistemaRRHH.BLL\\Implementacion\\HorarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:20:12.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PagoNomina2Service.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\PagoNomina2Service.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.BLL\\Implementacion\\PagoNomina2Service.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\PagoNomina2Service.cs",
+              "RelativeToolTip": "SistemaRRHH.BLL\\Implementacion\\PagoNomina2Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T19:06:43.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PagoNomina2Repositories.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\PagoNomina2Repositories.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Implementacion\\PagoNomina2Repositories.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\PagoNomina2Repositories.cs",
+              "RelativeToolTip": "SistemaRRHH.DAT\\Implementacion\\PagoNomina2Repositories.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T19:03:38.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IEmpleadoRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Interfaces\\IEmpleadoRepositorio.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Interfaces\\IEmpleadoRepositorio.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Interfaces\\IEmpleadoRepositorio.cs",
+              "RelativeToolTip": "SistemaRRHH.DAT\\Interfaces\\IEmpleadoRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T15:33:27.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IDepartamentoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Interfaces\\IDepartamentoRepository.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Interfaces\\IDepartamentoRepository.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Interfaces\\IDepartamentoRepository.cs",
+              "RelativeToolTip": "SistemaRRHH.DAT\\Interfaces\\IDepartamentoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T19:52:11.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ICargoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Interfaces\\ICargoRepository.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Interfaces\\ICargoRepository.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Interfaces\\ICargoRepository.cs",
+              "RelativeToolTip": "SistemaRRHH.DAT\\Interfaces\\ICargoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T23:25:56.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IContactoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Interfaces\\IContactoRepository.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Interfaces\\IContactoRepository.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Interfaces\\IContactoRepository.cs",
+              "RelativeToolTip": "SistemaRRHH.DAT\\Interfaces\\IContactoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T23:50:04.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IEmpleadoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Interfaces\\IEmpleadoRepository.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Interfaces\\IEmpleadoRepository.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Interfaces\\IEmpleadoRepository.cs",
+              "RelativeToolTip": "SistemaRRHH.DAT\\Interfaces\\IEmpleadoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T19:55:47.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IHistorialRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Interfaces\\IHistorialRepository.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Interfaces\\IHistorialRepository.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Interfaces\\IHistorialRepository.cs",
+              "RelativeToolTip": "SistemaRRHH.DAT\\Interfaces\\IHistorialRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T00:21:15.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IHorarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Interfaces\\IHorarioRepository.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Interfaces\\IHorarioRepository.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Interfaces\\IHorarioRepository.cs",
+              "RelativeToolTip": "SistemaRRHH.DAT\\Interfaces\\IHorarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:17:19.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Program.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Program.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Program.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T22:12:34.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SistemaRrhhWeb\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAswGAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T22:21:02.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "VMPagoNomina2Master.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Models\\VMPagoNomina2Master.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Models\\VMPagoNomina2Master.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Models\\VMPagoNomina2Master.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Models\\VMPagoNomina2Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T19:02:23.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SeccionHorario.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Horario\\SeccionHorario.cshtml",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\Horario\\SeccionHorario.cshtml",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Horario\\SeccionHorario.cshtml",
+              "RelativeToolTip": "SistemaRrhhWeb\\Views\\Horario\\SeccionHorario.cshtml",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAowBUBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T06:35:39.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Dependencia.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.IOC\\Dependencia.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.IOC\\Dependencia.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.IOC\\Dependencia.cs",
+              "RelativeToolTip": "SistemaRRHH.IOC\\Dependencia.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAswD0AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T22:02:09.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\appsettings.json",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\appsettings.json",
+              "RelativeToolTip": "SistemaRrhhWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-03T19:37:08.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PagoNomina2Controller.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\PagoNomina2Controller.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Controllers\\PagoNomina2Controller.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\PagoNomina2Controller.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Controllers\\PagoNomina2Controller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T19:08:01.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\PagoNomina2\\Index.cshtml",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\PagoNomina2\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\PagoNomina2\\Index.cshtml",
+              "RelativeToolTip": "SistemaRrhhWeb\\Views\\PagoNomina2\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T19:09:39.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "VMCargoIndex.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Models\\VMCargoIndex.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Models\\VMCargoIndex.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Models\\VMCargoIndex.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Models\\VMCargoIndex.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T23:33:31.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SistemaRRHH.IOC.csproj",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.IOC\\SistemaRRHH.IOC.csproj",
+              "RelativeDocumentMoniker": "SistemaRRHH.IOC\\SistemaRRHH.IOC.csproj",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.IOC\\SistemaRRHH.IOC.csproj",
+              "RelativeToolTip": "SistemaRRHH.IOC\\SistemaRRHH.IOC.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-25T22:01:37.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AsistenciaController.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\AsistenciaController.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Controllers\\AsistenciaController.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\AsistenciaController.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Controllers\\AsistenciaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T07:28:30.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SeccionAsistencia.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Asistencia\\SeccionAsistencia.cshtml",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\Asistencia\\SeccionAsistencia.cshtml",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Asistencia\\SeccionAsistencia.cshtml",
+              "RelativeToolTip": "SistemaRrhhWeb\\Views\\Asistencia\\SeccionAsistencia.cshtml",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAowKIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T07:31:03.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AsistenciaRepositories.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\AsistenciaRepositories.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Implementacion\\AsistenciaRepositories.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\AsistenciaRepositories.cs",
+              "RelativeToolTip": "SistemaRRHH.DAT\\Implementacion\\AsistenciaRepositories.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:50:41.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:25:59.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "HorarioController.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\HorarioController.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Controllers\\HorarioController.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\HorarioController.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Controllers\\HorarioController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAAEoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:29:00.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SistemaRRHH.BLL.csproj",
               "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj",
               "RelativeDocumentMoniker": "SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj",
               "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj",
               "RelativeToolTip": "SistemaRRHH.BLL\\SistemaRRHH.BLL.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-26T16:30:52.877Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T16:30:52.877Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 40,
+              "Title": "HorarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\HorarioRepository.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Implementacion\\HorarioRepository.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\HorarioRepository.cs",
+              "RelativeToolTip": "SistemaRRHH.DAT\\Implementacion\\HorarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:17:57.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "HistorialController.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\HistorialController.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Controllers\\HistorialController.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\HistorialController.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Controllers\\HistorialController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T00:27:22.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
               "Title": "SisRrhhP\u00F3nponpuriContext.cs",
               "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\DBContext\\SisRrhhP\u00F3nponpuriContext.cs",
               "RelativeDocumentMoniker": "SistemaRRHH.DAT\\DBContext\\SisRrhhP\u00F3nponpuriContext.cs",
               "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\DBContext\\SisRrhhP\u00F3nponpuriContext.cs",
               "RelativeToolTip": "SistemaRRHH.DAT\\DBContext\\SisRrhhP\u00F3nponpuriContext.cs",
-              "ViewState": "AgIAADcHAAAAAAAAAAAAAEsHAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAC4HAAAAAAAAAAAAAEoHAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T15:53:16.362Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T15:53:16.362Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "SistemaRRHH.DAT",
-              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj",
-              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj",
-              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj",
-              "RelativeToolTip": "SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-26T15:33:38.611Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "ComunicadosEmpleado.cs",
-              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.Entity\\ComunicadosEmpleado.cs",
-              "RelativeDocumentMoniker": "SistemaRRHH.Entity\\ComunicadosEmpleado.cs",
-              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.Entity\\ComunicadosEmpleado.cs",
-              "RelativeToolTip": "SistemaRRHH.Entity\\ComunicadosEmpleado.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T16:22:03.351Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Asistencia.cs",
-              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.Entity\\Asistencia.cs",
-              "RelativeDocumentMoniker": "SistemaRRHH.Entity\\Asistencia.cs",
-              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.Entity\\Asistencia.cs",
-              "RelativeToolTip": "SistemaRRHH.Entity\\Asistencia.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T16:21:42.83Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "sb-admin-2.css",
-              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\wwwroot\\css\\sb-admin-2.css",
-              "RelativeDocumentMoniker": "SistemaRrhhWeb\\wwwroot\\css\\sb-admin-2.css",
-              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\wwwroot\\css\\sb-admin-2.css",
-              "RelativeToolTip": "SistemaRrhhWeb\\wwwroot\\css\\sb-admin-2.css",
-              "ViewState": "AgIAAGkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-11-26T00:17:56.444Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "SistemaRRHH.IOC.csproj",
-              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.IOC\\SistemaRRHH.IOC.csproj",
-              "RelativeDocumentMoniker": "SistemaRRHH.IOC\\SistemaRRHH.IOC.csproj",
-              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.IOC\\SistemaRRHH.IOC.csproj",
-              "RelativeToolTip": "SistemaRRHH.IOC\\SistemaRRHH.IOC.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-25T22:01:37.924Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 43,
               "Title": "DashboardController.cs",
               "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\DashboardController.cs",
               "RelativeDocumentMoniker": "SistemaRrhhWeb\\Controllers\\DashboardController.cs",
@@ -354,55 +891,187 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "dashboard.cshtml",
-              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Dashboard\\dashboard.cshtml",
-              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\Dashboard\\dashboard.cshtml",
-              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Dashboard\\dashboard.cshtml",
-              "RelativeToolTip": "SistemaRrhhWeb\\Views\\Dashboard\\dashboard.cshtml",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAAAFkBAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-26T01:28:52.449Z"
+              "DocumentIndex": 44,
+              "Title": "HistorialService.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\HistorialService.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.BLL\\Implementacion\\HistorialService.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.BLL\\Implementacion\\HistorialService.cs",
+              "RelativeToolTip": "SistemaRRHH.BLL\\Implementacion\\HistorialService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T00:25:04.662Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "site.css",
-              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\wwwroot\\css\\site.css",
-              "RelativeDocumentMoniker": "SistemaRrhhWeb\\wwwroot\\css\\site.css",
-              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\wwwroot\\css\\site.css",
-              "RelativeToolTip": "SistemaRrhhWeb\\wwwroot\\css\\site.css",
+              "DocumentIndex": 45,
+              "Title": "VMHistorialIndex.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Models\\VMHistorialIndex.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Models\\VMHistorialIndex.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Models\\VMHistorialIndex.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Models\\VMHistorialIndex.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T00:26:46.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "VMEmpleadoIndex.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Models\\VMEmpleadoIndex.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Models\\VMEmpleadoIndex.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Models\\VMEmpleadoIndex.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Models\\VMEmpleadoIndex.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T20:40:01.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "VMDepartamentoIndex.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Models\\VMDepartamentoIndex.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Models\\VMDepartamentoIndex.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Models\\VMDepartamentoIndex.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Models\\VMDepartamentoIndex.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T19:57:36.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "VMContactoIndex.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Models\\VMContactoIndex.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Models\\VMContactoIndex.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Models\\VMContactoIndex.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Models\\VMContactoIndex.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T23:54:41.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Models\\ErrorViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-11-26T00:17:59.802Z"
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T20:46:33.055Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "_ViewStart.cshtml",
-              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\_ViewStart.cshtml",
-              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\_ViewStart.cshtml",
-              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\_ViewStart.cshtml",
-              "RelativeToolTip": "SistemaRrhhWeb\\Views\\_ViewStart.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 50,
+              "Title": "DepartamentoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\DepartamentoRepository.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Implementacion\\DepartamentoRepository.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\DepartamentoRepository.cs",
+              "RelativeToolTip": "SistemaRRHH.DAT\\Implementacion\\DepartamentoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T19:53:17.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ContactoController.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\ContactoController.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Controllers\\ContactoController.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\ContactoController.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Controllers\\ContactoController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T23:55:17.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "DepartamentoController.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\DepartamentoController.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Controllers\\DepartamentoController.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\DepartamentoController.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Controllers\\DepartamentoController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAswCoAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T19:58:18.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "AccesoController.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\AccesoController.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Controllers\\AccesoController.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\AccesoController.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Controllers\\AccesoController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:19:25.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "CargoController.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\CargoController.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Controllers\\CargoController.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\CargoController.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Controllers\\CargoController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T23:34:38.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "EmpleadoController.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\EmpleadoController.cs",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Controllers\\EmpleadoController.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Controllers\\EmpleadoController.cs",
+              "RelativeToolTip": "SistemaRrhhWeb\\Controllers\\EmpleadoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T20:28:40.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Implementacion\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\GenericRepository.cs",
+              "RelativeToolTip": "SistemaRRHH.DAT\\Implementacion\\GenericRepository.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T19:49:59.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "SeccionHistorial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Historial\\SeccionHistorial.cshtml",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\Historial\\SeccionHistorial.cshtml",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Historial\\SeccionHistorial.cshtml",
+              "RelativeToolTip": "SistemaRrhhWeb\\Views\\Historial\\SeccionHistorial.cshtml",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAAAJsAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-25T22:21:33.798Z"
+              "WhenOpened": "2025-12-03T00:30:47.691Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\_ViewImports.cshtml",
-              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\_ViewImports.cshtml",
-              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\_ViewImports.cshtml",
-              "RelativeToolTip": "SistemaRrhhWeb\\Views\\_ViewImports.cshtml",
+              "DocumentIndex": 60,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "SistemaRrhhWeb\\Views\\Home\\Privacy.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-25T22:21:31.685Z"
+              "WhenOpened": "2025-12-03T00:16:01.064Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 62,
               "Title": "Error.cshtml",
               "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Shared\\Error.cshtml",
               "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\Shared\\Error.cshtml",
@@ -414,7 +1083,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 61,
               "Title": "_ValidationScriptsPartial.cshtml",
               "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
               "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
@@ -423,6 +1092,186 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-11-25T22:21:19.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "SistemaRrhhWeb\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T22:21:31.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "SistemaRrhhWeb\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T22:21:33.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "SeccionContacto.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Contacto\\SeccionContacto.cshtml",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\Contacto\\SeccionContacto.cshtml",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Contacto\\SeccionContacto.cshtml",
+              "RelativeToolTip": "SistemaRrhhWeb\\Views\\Contacto\\SeccionContacto.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T00:08:11.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ContactoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\ContactoRepository.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Implementacion\\ContactoRepository.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\ContactoRepository.cs",
+              "RelativeToolTip": "SistemaRRHH.DAT\\Implementacion\\ContactoRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T23:50:46.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "CargoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\CargoRepository.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Implementacion\\CargoRepository.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\CargoRepository.cs",
+              "RelativeToolTip": "SistemaRRHH.DAT\\Implementacion\\CargoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T23:26:28.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "SeccionCargo.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Cargo\\SeccionCargo.cshtml",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\Cargo\\SeccionCargo.cshtml",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Cargo\\SeccionCargo.cshtml",
+              "RelativeToolTip": "SistemaRrhhWeb\\Views\\Cargo\\SeccionCargo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T23:36:09.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Acceso\\Login.cshtml",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\Acceso\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Acceso\\Login.cshtml",
+              "RelativeToolTip": "SistemaRrhhWeb\\Views\\Acceso\\Login.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T18:30:18.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Departamento.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Departamento\\Departamento.cshtml",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\Departamento\\Departamento.cshtml",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Departamento\\Departamento.cshtml",
+              "RelativeToolTip": "SistemaRrhhWeb\\Views\\Departamento\\Departamento.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T22:38:09.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "EmpleadoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\EmpleadoRepository.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\Implementacion\\EmpleadoRepository.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\Implementacion\\EmpleadoRepository.cs",
+              "RelativeToolTip": "SistemaRRHH.DAT\\Implementacion\\EmpleadoRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T19:56:43.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "SistemaRRHH.DAT.csproj",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj",
+              "RelativeDocumentMoniker": "SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj",
+              "RelativeToolTip": "SistemaRRHH.DAT\\SistemaRRHH.DAT.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-26T15:33:38.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "ComunicadosEmpleado.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.Entity\\ComunicadosEmpleado.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.Entity\\ComunicadosEmpleado.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.Entity\\ComunicadosEmpleado.cs",
+              "RelativeToolTip": "SistemaRRHH.Entity\\ComunicadosEmpleado.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T16:22:03.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "Asistencia.cs",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.Entity\\Asistencia.cs",
+              "RelativeDocumentMoniker": "SistemaRRHH.Entity\\Asistencia.cs",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRRHH.Entity\\Asistencia.cs",
+              "RelativeToolTip": "SistemaRRHH.Entity\\Asistencia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T16:21:42.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "sb-admin-2.css",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\wwwroot\\css\\sb-admin-2.css",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\wwwroot\\css\\sb-admin-2.css",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\wwwroot\\css\\sb-admin-2.css",
+              "RelativeToolTip": "SistemaRrhhWeb\\wwwroot\\css\\sb-admin-2.css",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-26T00:17:56.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Dashboard\\dashboard.cshtml",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\Views\\Dashboard\\dashboard.cshtml",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\Views\\Dashboard\\dashboard.cshtml",
+              "RelativeToolTip": "SistemaRrhhWeb\\Views\\Dashboard\\dashboard.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAFkBAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T01:28:52.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "SistemaRrhhWeb\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Coronel\\Desktop\\SISTEMA_PUNPUPURIN\\SolucionSistemaRRhh\\SistemaRrhhWeb\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "SistemaRrhhWeb\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-26T00:17:59.802Z"
             }
           ]
         }

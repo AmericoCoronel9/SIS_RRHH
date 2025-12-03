@@ -1,0 +1,227 @@
+﻿@model SistemaRrhhWeb.Models.VMCargoIndex
+@{
+    ViewData["Title"] = "Gestión de Cargos";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script> tailwind.config = { prefix: 'tw-', corePlugins: { preflight: false } } </script>
+
+<style>
+    .view-container {
+        font-family: 'Inter', sans-serif;
+        background-color: #f8fafc;
+        padding: 2rem;
+    }
+    /* Estilos Modal */
+    .modal {
+        display: none;
+        position: fixed;
+        z-index: 1050;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        overflow: auto;
+        background-color: rgba(0,0,0,0.5);
+        backdrop-filter: blur(2px);
+    }
+
+    .modal-content {
+        background-color: #fff;
+        margin: 5% auto;
+        padding: 0;
+        border-radius: 0.75rem;
+        width: 95%;
+        max-width: 600px;
+        animation: slideDown 0.3s;
+    }
+
+    .modal-header {
+        padding: 1.5rem;
+        border-bottom: 1px solid #e2e8f0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .modal-body {
+        padding: 2rem;
+    }
+
+    @@keyframes slideDown {
+        from {
+            transform: translateY(-20px);
+            opacity: 0;
+        }
+
+        to {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+</style>
+
+<div class="view-container tw-w-full">
+    <div class="tw-w-full tw-bg-white tw-shadow-lg tw-rounded-xl tw-overflow-hidden">
+
+        <!-- Header -->
+        <div class="tw-bg-blue-600 tw-p-5">
+            <h2 class="tw-text-xl tw-font-bold tw-text-white tw-m-0">Cargos y Puestos</h2>
+        </div>
+
+        <!-- Toolbar -->
+        <div class="tw-p-5 tw-flex tw-justify-between tw-items-center tw-border-b tw-border-gray-100">
+            <button onclick="openModal()" class="tw-bg-green-600 tw-text-white tw-px-5 tw-py-2.5 tw-rounded-lg tw-font-medium hover:tw-bg-green-700 tw-transition tw-flex tw-items-center tw-shadow-sm tw-border-0 tw-cursor-pointer">
+                <i class="fas fa-plus tw-mr-2"></i> Nuevo Cargo
+            </button>
+            <div class="tw-text-sm tw-text-gray-500">
+                Total registros: <strong>@Model.ListaCargos.Count</strong>
+            </div>
+        </div>
+
+        <!-- Tabla -->
+        <div class="tw-overflow-x-auto">
+            <table class="tw-min-w-full tw-divide-y tw-divide-gray-200">
+                <thead class="tw-bg-gray-50">
+                    <tr>
+                        <th class="tw-px-6 tw-py-3 tw-text-left tw-text-xs tw-font-bold tw-text-gray-500 tw-uppercase">Nombre del Cargo</th>
+                        <th class="tw-px-6 tw-py-3 tw-text-left tw-text-xs tw-font-bold tw-text-gray-500 tw-uppercase">Nivel Jerárquico</th>
+                        <th class="tw-px-6 tw-py-3 tw-text-left tw-text-xs tw-font-bold tw-text-gray-500 tw-uppercase">Salario Base</th>
+                        <th class="tw-px-6 tw-py-3 tw-text-left tw-text-xs tw-font-bold tw-text-gray-500 tw-uppercase">Estado</th>
+                        <th class="tw-px-6 tw-py-3 tw-text-right tw-text-xs tw-font-bold tw-text-gray-500 tw-uppercase">Acciones</th>
+                    </tr>
+                </thead>
+                <tbody class="tw-bg-white tw-divide-y tw-divide-gray-100">
+                    @foreach (var item in Model.ListaCargos)
+                    {
+                        <tr class="hover:tw-bg-blue-50 tw-transition">
+                            <td class="tw-px-6 tw-py-4">
+                                <div class="tw-font-medium tw-text-gray-900">@item.Nombre</div>
+                                <div class="tw-text-xs tw-text-gray-500 tw-mt-1">@item.Descripcion</div>
+                            </td>
+                            <td class="tw-px-6 tw-py-4">
+                                <span class="tw-inline-flex tw-items-center tw-justify-center tw-px-2.5 tw-py-0.5 tw-rounded-full tw-text-xs tw-font-medium tw-bg-blue-100 tw-text-blue-800">
+                                    Nivel @item.NivelJerarquico
+                                </span>
+                            </td>
+                            <td class="tw-px-6 tw-py-4 tw-text-gray-700 tw-font-medium">
+                                S/ @(item.SalarioBase?.ToString("N2") ?? "0.00")
+                            </td>
+                            <td class="tw-px-6 tw-py-4">
+                                @if (item.Estado == "Activo" || item.Estado == "activo")
+                                {
+                                    <span class="tw-text-green-600 tw-font-bold tw-text-xs tw-uppercase">● Activo</span>
+                                }
+                                else
+                                {
+                                    <span class="tw-text-gray-400 tw-font-bold tw-text-xs tw-uppercase">● Inactivo</span>
+                                }
+                            </td>
+                            <td class="tw-px-6 tw-py-4 tw-text-right">
+                                <button onclick="editar(@item.IdCargo)" class="tw-text-amber-500 hover:tw-text-amber-700 tw-mx-1 tw-border-0 tw-bg-transparent tw-cursor-pointer" title="Editar">
+                                    <i class="fas fa-pen"></i>
+                                </button>
+                                <form asp-action="Eliminar" asp-route-id="@item.IdCargo" method="post" onsubmit="return confirm('¿Eliminar cargo?');" style="display:inline;">
+                                    <button type="submit" class="tw-text-red-500 hover:tw-text-red-700 tw-mx-1 tw-border-0 tw-bg-transparent tw-cursor-pointer" title="Eliminar">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </form>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL FORMULARIO -->
+<div id="modalCargo" class="modal">
+    <div class="modal-content">
+        <form asp-action="Crear" method="post" id="formCargo">
+            <div class="modal-header">
+                <h3 class="tw-text-xl tw-font-bold tw-text-gray-800 tw-m-0">Información del Cargo</h3>
+                <button type="button" onclick="closeModal()" class="tw-text-gray-400 hover:tw-text-red-500 tw-bg-transparent tw-border-0 tw-text-2xl tw-cursor-pointer">&times;</button>
+            </div>
+
+            <div class="modal-body">
+                <input type="hidden" asp-for="NuevoCargo.IdCargo" id="txtId" value="0" />
+
+                <div class="tw-space-y-4">
+                    <div>
+                        <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Nombre del Cargo *</label>
+                        <input asp-for="NuevoCargo.Nombre" id="txtNombre" class="tw-w-full tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-blue-500 tw-outline-none" required placeholder="Ej: Analista Senior" />
+                    </div>
+
+                    <div class="tw-grid tw-grid-cols-2 tw-gap-4">
+                        <div>
+                            <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Nivel Jerárquico</label>
+                            <input asp-for="NuevoCargo.NivelJerarquico" id="txtNivel" type="number" class="tw-w-full tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-blue-500 tw-outline-none" placeholder="1-10" />
+                        </div>
+                        <div>
+                            <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Salario Base (S/)</label>
+                            <input asp-for="NuevoCargo.SalarioBase" id="txtSalario" type="number" step="0.01" class="tw-w-full tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-blue-500 tw-outline-none" />
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Descripción</label>
+                        <textarea asp-for="NuevoCargo.Descripcion" id="txtDescripcion" rows="3" class="tw-w-full tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-blue-500 tw-outline-none" placeholder="Responsabilidades principales..."></textarea>
+                    </div>
+
+                    <div>
+                        <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Estado</label>
+                        <select asp-for="NuevoCargo.Estado" id="cmbEstado" class="tw-w-full tw-bg-white tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-blue-500 tw-outline-none">
+                            <option value="Activo">Activo</option>
+                            <option value="Inactivo">Inactivo</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tw-bg-gray-50 tw-px-6 tw-py-4 tw-rounded-b-xl tw-text-right tw-border-t tw-border-gray-100">
+                <button type="button" onclick="closeModal()" class="tw-text-gray-600 tw-mr-4 tw-font-medium hover:tw-text-gray-800 tw-cursor-pointer tw-border-0 tw-bg-transparent">Cancelar</button>
+                <button type="submit" class="tw-bg-blue-600 tw-text-white tw-px-6 tw-py-2 tw-rounded-lg tw-font-medium hover:tw-bg-blue-700 tw-shadow-md tw-border-0 tw-cursor-pointer">Guardar</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+    const modal = document.getElementById("modalCargo");
+    const form = document.getElementById("formCargo");
+
+    function openModal() {
+        form.reset();
+        document.getElementById("txtId").value = "0";
+        document.getElementById("cmbEstado").value = "Activo";
+        form.action = '@Url.Action("Crear", "Cargo")';
+        modal.style.display = "block";
+    }
+
+    function closeModal() {
+        modal.style.display = "none";
+    }
+
+    function editar(id) {
+        fetch(`@Url.Action("Obtener", "Cargo")?id=${id}`)
+            .then(r => r.json())
+            .then(res => {
+                if(res.success) {
+                    const d = res.data;
+                    document.getElementById("txtId").value = d.idCargo;
+                    document.getElementById("txtNombre").value = d.nombre;
+                    document.getElementById("txtDescripcion").value = d.descripcion;
+                    document.getElementById("txtNivel").value = d.nivelJerarquico;
+                    document.getElementById("txtSalario").value = d.salarioBase;
+                    document.getElementById("cmbEstado").value = d.estado;
+
+                    form.action = '@Url.Action("Editar", "Cargo")';
+                    modal.style.display = "block";
+                }
+            });
+    }
+
+    window.onclick = e => { if(e.target == modal) closeModal() };
+</script>

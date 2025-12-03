@@ -1,0 +1,316 @@
+﻿@model SistemaRrhhWeb.Models.VMHistorialIndex
+@{
+    ViewData["Title"] = "Historial Laboral";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script> tailwind.config = { prefix: 'tw-', corePlugins: { preflight: false } } </script>
+
+<style>
+    .view-container {
+        font-family: 'Inter', sans-serif;
+        background-color: #f8fafc;
+        padding: 2rem;
+    }
+
+    /* Estilos Timeline */
+    .timeline {
+        position: relative;
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background-color: #e2e8f0;
+            top: 0;
+            bottom: 0;
+            left: 24px;
+            margin-left: -2px;
+        }
+
+    .timeline-item {
+        padding: 10px 40px;
+        position: relative;
+        background-color: inherit;
+        width: 100%;
+    }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            right: auto;
+            background-color: white;
+            border: 4px solid #3b82f6;
+            top: 24px;
+            border-radius: 50%;
+            z-index: 1;
+            left: 15px;
+        }
+
+    .timeline-content {
+        padding: 20px;
+        background-color: white;
+        position: relative;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+        border: 1px solid #f1f5f9;
+        transition: all 0.3s;
+    }
+
+        .timeline-content:hover {
+            transform: translateX(5px);
+            border-color: #bfdbfe;
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+        }
+
+    /* Modal */
+    .modal {
+        display: none;
+        position: fixed;
+        z-index: 1050;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        overflow: auto;
+        background-color: rgba(0,0,0,0.5);
+        backdrop-filter: blur(2px);
+    }
+
+    .modal-content {
+        background-color: #fff;
+        margin: 5% auto;
+        padding: 0;
+        border-radius: 0.75rem;
+        width: 95%;
+        max-width: 700px;
+        animation: slideDown 0.3s;
+    }
+
+    .modal-header {
+        padding: 1.5rem;
+        border-bottom: 1px solid #e2e8f0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .modal-body {
+        padding: 2rem;
+    }
+
+    @@keyframes slideDown {
+        from {
+            transform: translateY(-20px);
+            opacity: 0;
+        }
+
+        to {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+</style>
+
+<div class="view-container tw-w-full">
+
+    <!-- Encabezado -->
+    <div class="tw-flex tw-justify-between tw-items-center tw-mb-8">
+        <div>
+            <h2 class="tw-text-3xl tw-font-bold tw-text-gray-800">Historial Laboral</h2>
+            <p class="tw-text-gray-500">Línea de tiempo de cambios y movimientos.</p>
+        </div>
+
+        <div class="tw-flex tw-gap-3">
+            <!-- Filtro simple -->
+            <form asp-action="SeccionHistorial" method="get" class="tw-flex tw-gap-2">
+                <select name="idEmpleadoFiltro" asp-items="ViewBag.Empleados" class="tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 tw-text-sm focus:tw-outline-none focus:tw-ring-2 focus:tw-ring-blue-500" onchange="this.form.submit()">
+                    <option value="">-- Ver Todos --</option>
+                </select>
+            </form>
+
+            <button onclick="openModal()" class="tw-bg-blue-600 tw-text-white tw-px-5 tw-py-2.5 tw-rounded-lg tw-font-medium hover:tw-bg-blue-700 tw-transition tw-shadow-sm tw-border-0 tw-cursor-pointer">
+                <i class="fas fa-plus tw-mr-2"></i> Registrar Movimiento
+            </button>
+        </div>
+    </div>
+
+    <!-- TIMELINE -->
+    <div class="timeline">
+
+        @foreach (var item in Model.ListaHistorial)
+        {
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="tw-flex tw-justify-between tw-items-start">
+                        <!-- Info Principal -->
+                        <div>
+                            <span class="tw-text-xs tw-font-bold tw-text-blue-600 tw-uppercase tw-tracking-wide">
+                                @(item.FechaInicio.ToString("dd MMM yyyy") ?? "-")
+                                @if (item.FechaFin != null)
+                                {
+                                    <span class="tw-text-gray-400"> a @item.FechaFin?.ToString("dd MMM yyyy")</span>
+                                }
+                                else
+                                {
+                                    <span class="tw-text-green-600 tw-bg-green-50 tw-px-2 tw-rounded-full tw-ml-1">ACTUAL</span>
+                                }
+                            </span>
+                            <h3 class="tw-text-lg tw-font-bold tw-text-gray-800 tw-mt-1">
+                                @(item.IdEmpleadoNavigation?.Nombres ?? "Empleado") @(item.IdEmpleadoNavigation?.ApellidoPaterno ?? "")
+                            </h3>
+                            <div class="tw-flex tw-gap-4 tw-mt-2">
+                                <div class="tw-flex tw-items-center tw-text-sm tw-text-gray-600">
+                                    <i class="fas fa-briefcase tw-mr-2 tw-text-gray-400"></i> @(item.IdCargoNavigation?.Nombre ?? "Sin Cargo")
+                                </div>
+                                <div class="tw-flex tw-items-center tw-text-sm tw-text-gray-600">
+                                    <i class="fas fa-building tw-mr-2 tw-text-gray-400"></i> @(item.IdDepartamentoNavigation?.Nombre ?? "Sin Depto")
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Acciones -->
+                        <div class="tw-flex tw-gap-2">
+                            <button onclick="editar(@item.IdHistorial)" class="tw-text-gray-400 hover:tw-text-blue-600 tw-transition tw-bg-transparent tw-border-0 tw-cursor-pointer">
+                                <i class="fas fa-pen"></i>
+                            </button>
+                            <form asp-action="Eliminar" asp-route-id="@item.IdHistorial" method="post" onsubmit="return confirm('¿Eliminar registro?');" style="display:inline;">
+                                <button type="submit" class="tw-text-gray-400 hover:tw-text-red-500 tw-transition tw-bg-transparent tw-border-0 tw-cursor-pointer">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Motivo -->
+                    <div class="tw-mt-4 tw-pt-3 tw-border-t tw-border-gray-100 tw-text-sm tw-text-gray-500">
+                        <span class="tw-font-semibold tw-text-gray-700">Motivo:</span> @item.MotivoCambio
+                        @if (!string.IsNullOrEmpty(item.Observaciones))
+                        {
+                            <p class="tw-mt-1 tw-italic">"@item.Observaciones"</p>
+                        }
+                    </div>
+                </div>
+            </div>
+        }
+
+        @if (!Model.ListaHistorial.Any())
+        {
+            <div class="tw-text-center tw-py-10 tw-text-gray-400 tw-ml-8">
+                No hay movimientos registrados.
+            </div>
+        }
+
+    </div>
+</div>
+
+<!-- MODAL FORMULARIO -->
+<div id="modalHistorial" class="modal">
+    <div class="modal-content">
+        <form asp-action="Crear" method="post" id="formHistorial">
+            <div class="modal-header">
+                <h3 class="tw-text-xl tw-font-bold tw-text-gray-800 tw-m-0">Registro de Movimiento</h3>
+                <button type="button" onclick="closeModal()" class="tw-text-gray-400 hover:tw-text-red-500 tw-bg-transparent tw-border-0 tw-text-2xl tw-cursor-pointer">&times;</button>
+            </div>
+
+            <div class="modal-body">
+                <input type="hidden" asp-for="NuevoHistorial.IdHistorial" id="txtId" value="0" />
+
+                <div class="tw-space-y-4">
+                    <div>
+                        <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Empleado *</label>
+                        <select asp-for="NuevoHistorial.IdEmpleado" asp-items="ViewBag.Empleados" id="cmbEmpleado" class="tw-w-full tw-bg-white tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-blue-500 tw-outline-none" required>
+                            <option value="">-- Seleccionar Empleado --</option>
+                        </select>
+                    </div>
+
+                    <div class="tw-grid tw-grid-cols-2 tw-gap-4">
+                        <div>
+                            <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Nuevo Cargo *</label>
+                            <select asp-for="NuevoHistorial.IdCargo" asp-items="ViewBag.Cargos" id="cmbCargo" class="tw-w-full tw-bg-white tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-blue-500 tw-outline-none" required>
+                                <option value="">-- Seleccionar Cargo --</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Nuevo Departamento *</label>
+                            <select asp-for="NuevoHistorial.IdDepartamento" asp-items="ViewBag.Departamentos" id="cmbDepto" class="tw-w-full tw-bg-white tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-blue-500 tw-outline-none" required>
+                                <option value="">-- Seleccionar Área --</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="tw-grid tw-grid-cols-2 tw-gap-4">
+                        <div>
+                            <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Fecha Inicio *</label>
+                            <input asp-for="NuevoHistorial.FechaInicio" type="date" id="txtFechaInicio" class="tw-w-full tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-blue-500 tw-outline-none" required />
+                        </div>
+                        <div>
+                            <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Fecha Fin (Opcional)</label>
+                            <input asp-for="NuevoHistorial.FechaFin" type="date" id="txtFechaFin" class="tw-w-full tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-blue-500 tw-outline-none" />
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Motivo del Cambio *</label>
+                        <input asp-for="NuevoHistorial.MotivoCambio" id="txtMotivo" class="tw-w-full tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-blue-500 tw-outline-none" required placeholder="Ej: Ascenso, Traslado, Nuevo Ingreso" />
+                    </div>
+
+                    <div>
+                        <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Observaciones</label>
+                        <textarea asp-for="NuevoHistorial.Observaciones" id="txtObservaciones" rows="3" class="tw-w-full tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-blue-500 tw-outline-none"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tw-bg-gray-50 tw-px-6 tw-py-4 tw-rounded-b-xl tw-text-right tw-border-t tw-border-gray-100">
+                <button type="button" onclick="closeModal()" class="tw-text-gray-600 tw-mr-4 tw-font-medium hover:tw-text-gray-800 tw-cursor-pointer tw-border-0 tw-bg-transparent">Cancelar</button>
+                <button type="submit" class="tw-bg-blue-600 tw-text-white tw-px-6 tw-py-2 tw-rounded-lg tw-font-medium hover:tw-bg-blue-700 tw-shadow-md tw-border-0 tw-cursor-pointer">Guardar Movimiento</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+    const modal = document.getElementById("modalHistorial");
+    const form = document.getElementById("formHistorial");
+
+    function openModal() {
+        form.reset();
+        document.getElementById("txtId").value = "0";
+        form.action = '@Url.Action("Crear", "Historial")';
+        modal.style.display = "block";
+    }
+
+    function closeModal() {
+        modal.style.display = "none";
+    }
+
+    function editar(id) {
+        fetch(`@Url.Action("Obtener", "Historial")?id=${id}`)
+            .then(r => r.json())
+            .then(res => {
+                if(res.success) {
+                    const d = res.data;
+                    document.getElementById("txtId").value = d.idHistorial;
+                    document.getElementById("cmbEmpleado").value = d.idEmpleado;
+                    document.getElementById("cmbCargo").value = d.idCargo;
+                    document.getElementById("cmbDepto").value = d.idDepartamento;
+                    document.getElementById("txtFechaInicio").value = res.fechaInicio;
+                    document.getElementById("txtFechaFin").value = res.fechaFin;
+                    document.getElementById("txtMotivo").value = d.motivoCambio;
+                    document.getElementById("txtObservaciones").value = d.observaciones;
+
+                    form.action = '@Url.Action("Editar", "Historial")';
+                    modal.style.display = "block";
+                }
+            });
+    }
+
+    window.onclick = e => { if(e.target == modal) closeModal() };
+</script>

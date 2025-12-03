@@ -1,0 +1,391 @@
+﻿@model SistemaRrhhWeb.Models.VMPagoNomina2Master
+@{
+    ViewData["Title"] = "Gestión Nómina 2.0";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+
+    var conceptos = Model.ListaConceptos;
+
+    // --- RESTAURADO: CÁLCULOS DE KPIs (Blindados contra nulos) ---
+    // Usamos (decimal?) para proteger el cálculo si la base de datos devuelve nulos
+    var totalPagado = Model.ListaPagos.Sum(x => (decimal?)x.SueldoNeto ?? 0m);
+    var totalImpuestos = Model.ListaPagos.Sum(x => (decimal?)x.TotalDescuentos ?? 0m);
+    var conteoEmpleados = Model.ListaPagos.Count();
+}
+
+<!-- LIBRERÍAS -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script> tailwind.config = { prefix: 'tw-', corePlugins: { preflight: false } } </script>
+
+<style>
+    /* Estilos para Impresión */
+    @@media print {
+        body * {
+            visibility: hidden;
+        }
+
+        #modalBoleta, #modalBoleta * {
+            visibility: visible;
+        }
+
+        #modalBoleta {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: white;
+        }
+
+        .no-print {
+            display: none !important;
+        }
+    }
+
+    .kpi-card {
+        transition: all 0.3s;
+    }
+
+        .kpi-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+</style>
+
+<div class="tw-p-6 tw-bg-slate-50 tw-min-h-screen" x-data="nominaApp()">
+
+    <!-- ENCABEZADO DASHBOARD -->
+    <div class="tw-mb-8">
+        <div class="tw-flex tw-justify-between tw-items-end">
+            <div>
+                <h1 class="tw-text-3xl tw-font-bold tw-text-slate-800">Centro de Control de Nómina</h1>
+                <p class="tw-text-slate-500 tw-mt-1">Periodo Activo: <span class="tw-font-bold tw-text-indigo-600 tw-text-lg">@ViewBag.PeriodoActual</span></p>
+            </div>
+
+            <!-- Navegación Tabs -->
+            <div class="tw-bg-white tw-p-1 tw-rounded-xl tw-shadow-sm tw-border tw-border-slate-200 tw-flex">
+                <button @@click="tab='operaciones'" :class="tab==='operaciones' ? 'tw-bg-indigo-50 tw-text-indigo-600 tw-font-bold' : 'tw-text-slate-500 hover:tw-text-slate-700'" class="tw-px-5 tw-py-2.5 tw-rounded-lg tw-transition-all tw-flex tw-items-center">
+                    <i class="fas fa-chart-pie tw-mr-2"></i> Operaciones
+                </button>
+                <button @@click="tab='periodos'" :class="tab==='periodos' ? 'tw-bg-indigo-50 tw-text-indigo-600 tw-font-bold' : 'tw-text-slate-500 hover:tw-text-slate-700'" class="tw-px-5 tw-py-2.5 tw-rounded-lg tw-transition-all tw-flex tw-items-center">
+                    <i class="fas fa-calendar-alt tw-mr-2"></i> Periodos
+                </button>
+                <button @@click="tab='conceptos'" :class="tab==='conceptos' ? 'tw-bg-indigo-50 tw-text-indigo-600 tw-font-bold' : 'tw-text-slate-500 hover:tw-text-slate-700'" class="tw-px-5 tw-py-2.5 tw-rounded-lg tw-transition-all tw-flex tw-items-center">
+                    <i class="fas fa-sliders-h tw-mr-2"></i> Reglas
+                </button>
+            </div>
+        </div>
+
+        <!-- ALERTAS DE SISTEMA (TempData) -->
+        @if (TempData["Mensaje"] != null)
+        {
+            <div x-init="Swal.fire({ icon: 'success', title: '¡Éxito!', text: '@TempData["Mensaje"]', timer: 2000, showConfirmButton: false })"></div>
+        }
+        @if (TempData["Error"] != null)
+        {
+            <div x-init="Swal.fire({ icon: 'error', title: 'Error', text: '@TempData["Error"]' })"></div>
+        }
+    </div>
+
+    <!-- PESTAÑA 1: OPERACIONES (DASHBOARD) -->
+    <div x-show="tab === 'operaciones'" class="tw-space-y-6" x-transition>
+
+        <!-- TARJETAS KPI (Resumen Financiero) - RESTAURADAS -->
+        <div class="tw-grid tw-grid-cols-1 md:tw-grid-cols-3 tw-gap-6">
+            <div class="kpi-card tw-bg-white tw-p-6 tw-rounded-2xl tw-shadow-sm tw-border-l-4 tw-border-emerald-500">
+                <div class="tw-flex tw-justify-between tw-items-start">
+                    <div>
+                        <p class="tw-text-xs tw-font-bold tw-text-slate-400 tw-uppercase">Total Neto Pagado</p>
+                        <h3 class="tw-text-2xl tw-font-bold tw-text-slate-800">S/ @totalPagado.ToString("N2")</h3>
+                    </div>
+                    <div class="tw-p-3 tw-bg-emerald-50 tw-text-emerald-600 tw-rounded-lg"><i class="fas fa-wallet tw-text-xl"></i></div>
+                </div>
+            </div>
+            <div class="kpi-card tw-bg-white tw-p-6 tw-rounded-2xl tw-shadow-sm tw-border-l-4 tw-border-rose-500">
+                <div class="tw-flex tw-justify-between tw-items-start">
+                    <div>
+                        <p class="tw-text-xs tw-font-bold tw-text-slate-400 tw-uppercase">Retenciones / Impuestos</p>
+                        <h3 class="tw-text-2xl tw-font-bold tw-text-slate-800">S/ @totalImpuestos.ToString("N2")</h3>
+                    </div>
+                    <div class="tw-p-3 tw-bg-rose-50 tw-text-rose-600 tw-rounded-lg"><i class="fas fa-hand-holding-usd tw-text-xl"></i></div>
+                </div>
+            </div>
+            <div class="kpi-card tw-bg-white tw-p-6 tw-rounded-2xl tw-shadow-sm tw-border-l-4 tw-border-blue-500">
+                <div class="tw-flex tw-justify-between tw-items-start">
+                    <div>
+                        <p class="tw-text-xs tw-font-bold tw-text-slate-400 tw-uppercase">Empleados Procesados</p>
+                        <h3 class="tw-text-2xl tw-font-bold tw-text-slate-800">@conteoEmpleados</h3>
+                    </div>
+                    <div class="tw-p-3 tw-bg-blue-50 tw-text-blue-600 tw-rounded-lg"><i class="fas fa-users tw-text-xl"></i></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tw-grid tw-grid-cols-12 tw-gap-6">
+            <!-- FORMULARIO DE CÁLCULO -->
+            <div class="tw-col-span-12 lg:tw-col-span-4">
+                <div class="tw-bg-white tw-p-6 tw-rounded-2xl tw-shadow-sm tw-border tw-border-slate-100 tw-sticky tw-top-6">
+                    <div class="tw-flex tw-items-center tw-mb-6">
+                        <div class="tw-w-10 tw-h-10 tw-rounded-full tw-bg-indigo-100 tw-text-indigo-600 tw-flex tw-items-center tw-justify-center tw-mr-3">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <div>
+                            <h3 class="tw-font-bold tw-text-lg tw-text-slate-800">Procesar Pago</h3>
+                            <p class="tw-text-xs tw-text-slate-400">Calcula la nómina individual</p>
+                        </div>
+                    </div>
+
+                    <form asp-action="Calcular" method="post" class="tw-space-y-5" @@submit="isLoading = true">
+                        <div>
+                            <label class="tw-block tw-text-xs tw-font-bold tw-text-slate-500 tw-uppercase tw-mb-1">Periodo</label>
+                            <select name="idPeriodo" asp-items="ViewBag.PeriodosCombo" class="tw-w-full tw-bg-slate-50 tw-border tw-border-slate-200 tw-rounded-lg tw-px-4 tw-py-3 focus:tw-outline-none focus:tw-ring-2 focus:tw-ring-indigo-500 focus:tw-bg-white tw-transition"></select>
+                        </div>
+                        <div>
+                            <label class="tw-block tw-text-xs tw-font-bold tw-text-slate-500 tw-uppercase tw-mb-1">Empleado</label>
+                            <select name="idEmpleado" asp-items="ViewBag.Empleados" class="tw-w-full tw-bg-slate-50 tw-border tw-border-slate-200 tw-rounded-lg tw-px-4 tw-py-3 focus:tw-outline-none focus:tw-ring-2 focus:tw-ring-indigo-500 focus:tw-bg-white tw-transition"></select>
+                        </div>
+
+                        <div class="tw-pt-2">
+                            <label class="tw-block tw-text-xs tw-font-bold tw-text-slate-500 tw-uppercase tw-mb-1">Sueldo Base Manual (Opcional)</label>
+                            <div class="tw-relative">
+                                <span class="tw-absolute tw-left-3 tw-top-3 tw-text-slate-400">S/</span>
+                                <input name="sueldoBase" type="number" step="0.01" value="0" class="tw-w-full tw-pl-8 tw-bg-slate-50 tw-border tw-border-slate-200 tw-rounded-lg tw-px-4 tw-py-3 focus:tw-outline-none focus:tw-ring-2 focus:tw-ring-indigo-500" placeholder="0.00" />
+                            </div>
+                            <p class="tw-text-xs tw-text-slate-400 tw-mt-1">* Si es 0, se usa el sueldo del cargo.</p>
+                        </div>
+
+                        <button type="submit" class="tw-w-full tw-bg-indigo-600 tw-text-white tw-py-3.5 tw-rounded-xl tw-font-bold tw-shadow-lg tw-shadow-indigo-200 hover:tw-bg-indigo-700 tw-transition-all hover:tw-translate-y-[-2px] tw-flex tw-justify-center tw-items-center" :disabled="isLoading">
+                            <span x-show="!isLoading">CALCULAR AHORA</span>
+                            <span x-show="isLoading"><i class="fas fa-spinner fa-spin"></i> Procesando...</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- TABLA DE PAGOS -->
+            <div class="tw-col-span-12 lg:tw-col-span-8">
+                <div class="tw-bg-white tw-rounded-2xl tw-shadow-sm tw-border tw-border-slate-100 tw-overflow-hidden">
+
+                    <!-- Toolbar Tabla -->
+                    <div class="tw-px-6 tw-py-4 tw-border-b tw-border-slate-100 tw-flex tw-flex-col md:tw-flex-row tw-justify-between tw-items-center tw-gap-4">
+                        <h3 class="tw-font-bold tw-text-slate-800">Historial de Pagos</h3>
+                        <div class="tw-relative tw-w-full md:tw-w-64">
+                            <i class="fas fa-search tw-absolute tw-left-3 tw-top-3 tw-text-slate-400"></i>
+                            <input type="text" x-model="search" placeholder="Buscar empleado..." class="tw-w-full tw-pl-10 tw-pr-4 tw-py-2 tw-bg-slate-50 tw-border tw-border-slate-200 tw-rounded-lg focus:tw-outline-none focus:tw-ring-2 focus:tw-ring-indigo-500">
+                        </div>
+                    </div>
+
+                    <div class="tw-overflow-x-auto">
+                        <table class="tw-w-full tw-text-sm">
+                            <thead class="tw-bg-slate-50 tw-text-slate-500 tw-uppercase tw-text-xs">
+                                <tr>
+                                    <th class="tw-px-6 tw-py-3 tw-text-left">Empleado</th>
+                                    <th class="tw-px-6 tw-py-3 tw-text-right">Base</th>
+                                    <th class="tw-px-6 tw-py-3 tw-text-right">Ingresos</th>
+                                    <th class="tw-px-6 tw-py-3 tw-text-right">Descuentos</th>
+                                    <th class="tw-px-6 tw-py-3 tw-text-right">Neto</th>
+                                    <th class="tw-px-6 tw-py-3 tw-text-center">Acciones</th>
+                                </tr>
+                            </thead>
+                            <tbody class="tw-divide-y tw-divide-slate-100">
+                                @foreach (var item in Model.ListaPagos)
+                                {
+                                    <tr class="hover:tw-bg-slate-50 tw-transition" x-show="matchesSearch('@item.IdEmpleadoNavigation?.Nombres', '@item.IdEmpleadoNavigation?.Dni')">
+                                        <td class="tw-px-6 tw-py-4">
+                                            <div class="tw-flex tw-items-center">
+                                                <div class="tw-h-8 tw-w-8 tw-rounded-full tw-bg-indigo-100 tw-text-indigo-600 tw-flex tw-items-center tw-justify-center tw-font-bold tw-mr-3 tw-text-xs">
+                                                    @item.IdEmpleadoNavigation?.Nombres?.Substring(0, 1)
+                                                </div>
+                                                <div>
+                                                    <p class="tw-font-bold tw-text-slate-700">@item.IdEmpleadoNavigation?.Nombres</p>
+                                                    <p class="tw-text-xs tw-text-slate-400">@item.IdEmpleadoNavigation?.Dni</p>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <!-- CORRECCIÓN BLINDADA CONTRA NULOS -->
+                                        <td class="tw-px-6 tw-py-4 tw-text-right tw-text-slate-500">S/ @item.SueldoBase.ToString("N2")</td>
+                                        <td class="tw-px-6 tw-py-4 tw-text-right tw-text-emerald-600 tw-font-medium">
+                                            @(((decimal?)item.TotalIngresos ?? 0m).ToString("N2"))
+                                        </td>
+                                        <td class="tw-px-6 tw-py-4 tw-text-right tw-text-rose-500 tw-font-medium">
+                                            @(((decimal?)item.TotalDescuentos ?? 0m).ToString("N2"))
+                                        </td>
+                                        <td class="tw-px-6 tw-py-4 tw-text-right">
+                                            <span class="tw-bg-emerald-100 tw-text-emerald-800 tw-px-2.5 tw-py-0.5 tw-rounded-full tw-font-bold tw-text-xs">
+                                                S/ @(((decimal?)item.SueldoNeto ?? 0m).ToString("N2"))
+                                            </span>
+                                        </td>
+                                        <td class="tw-px-6 tw-py-4 tw-text-center">
+                                            <button @@click="verBoleta(@item.IdNomina)" class="tw-text-slate-400 hover:tw-text-indigo-600 tw-p-1 tw-mx-1" title="Ver Boleta">
+                                                <i class="fas fa-receipt fa-lg"></i>
+                                            </button>
+                                            <button @@click="confirmarEliminar(@item.IdNomina)" class="tw-text-slate-400 hover:tw-text-rose-500 tw-p-1 tw-mx-1" title="Eliminar">
+                                                <i class="fas fa-trash-alt"></i>
+                                            </button>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+
+                        <!-- Estado Vacío -->
+                        @if (!Model.ListaPagos.Any())
+                        {
+                            <div class="tw-p-12 tw-text-center tw-text-slate-400">
+                                <i class="fas fa-inbox tw-text-4xl tw-mb-3 tw-opacity-30"></i>
+                                <p>No hay pagos registrados en este periodo.</p>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PESTAÑA 2: PERIODOS (Restaurada y funcional) -->
+    <div x-show="tab === 'periodos'" style="display:none" x-transition.opacity>
+        <div class="tw-bg-white tw-p-8 tw-rounded-2xl tw-shadow-sm tw-max-w-4xl tw-mx-auto">
+            <div class="tw-flex tw-justify-between tw-items-center tw-mb-6">
+                <h3 class="tw-font-bold tw-text-xl text-slate-800">Gestión de Periodos Contables</h3>
+                <span class="tw-text-xs tw-bg-blue-100 tw-text-blue-700 tw-px-3 tw-py-1 tw-rounded-full tw-font-bold">Año Fiscal 2024</span>
+            </div>
+
+            <form asp-action="CrearPeriodo" method="post" class="tw-bg-slate-50 tw-p-6 tw-rounded-xl tw-border tw-border-slate-200 tw-mb-8">
+                <div class="tw-grid tw-grid-cols-1 md:tw-grid-cols-5 tw-gap-4 tw-items-end">
+                    <div><label class="tw-text-xs font-bold tw-uppercase tw-text-slate-500">Año</label><input name="Anio" value="@DateTime.Now.Year" class="tw-w-full tw-border tw-rounded-lg tw-p-2.5" /></div>
+                    <div><label class="tw-text-xs font-bold tw-uppercase tw-text-slate-500">Mes</label><input name="Mes" type="number" min="1" max="12" class="tw-w-full tw-border tw-rounded-lg tw-p-2.5" /></div>
+                    <div><label class="tw-text-xs font-bold tw-uppercase tw-text-slate-500">Inicio</label><input name="FechaInicio" type="date" class="tw-w-full tw-border tw-rounded-lg tw-p-2.5" /></div>
+                    <div><label class="tw-text-xs font-bold tw-uppercase tw-text-slate-500">Fin</label><input name="FechaFin" type="date" class="tw-w-full tw-border tw-rounded-lg tw-p-2.5" /></div>
+                    <button class="tw-bg-indigo-600 tw-text-white tw-px-4 tw-py-2.5 tw-rounded-lg tw-font-bold hover:tw-bg-indigo-700">Abrir Periodo</button>
+                </div>
+            </form>
+
+            <table class="tw-w-full tw-text-sm">
+                <thead class="tw-bg-slate-100"><tr><th class="tw-p-3 tw-text-left tw-rounded-l-lg">Periodo</th><th class="tw-p-3 tw-text-left">Rango de Fechas</th><th class="tw-p-3 tw-text-center tw-rounded-r-lg">Estado</th></tr></thead>
+                <tbody class="tw-divide-y">
+                    @foreach (var p in Model.ListaPeriodos)
+                    {
+                        <tr>
+                            <td class="tw-p-3 tw-font-bold">@p.Anio - @p.Mes.ToString("00")</td>
+                            <td class="tw-p-3 tw-text-slate-600">Del @p.FechaInicio.ToString("dd/MM") al @p.FechaFin.ToString("dd/MM")</td>
+                            <td class="tw-p-3 tw-text-center"><span class="tw-px-3 tw-py-1 tw-rounded-full tw-text-xs tw-font-bold @(p.Estado=="Abierto"?"tw-bg-emerald-100 tw-text-emerald-700":"tw-bg-slate-200 tw-text-slate-600")">@p.Estado</span></td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- PESTAÑA 3: CONCEPTOS -->
+    <div x-show="tab === 'conceptos'" class="tw-bg-white tw-rounded-xl tw-shadow-sm tw-p-6" style="display:none">
+        <form asp-action="CrearConcepto" method="post" class="tw-flex tw-gap-2 tw-mb-6">
+            <input name="Nombre" placeholder="Nombre" class="tw-border tw-rounded tw-px-2" required />
+            <select name="Tipo" class="tw-border tw-rounded tw-px-2"><option value="Ingreso">Ingreso</option><option value="Descuento">Descuento</option><option value="Aporte">Aporte</option></select>
+            <select name="BaseCalculo" class="tw-border tw-rounded tw-px-2"><option value="Porcentaje">%</option><option value="Fijo">Fijo</option></select>
+            <input name="Valor" placeholder="Valor" class="tw-border tw-rounded tw-px-2 tw-w-20" required />
+            <button class="tw-bg-green-600 tw-text-white tw-px-4 tw-rounded">Agregar</button>
+        </form>
+        <div class="tw-grid tw-grid-cols-3 tw-gap-4">
+            @foreach (var c in Model.ListaConceptos)
+            {
+                <div class="tw-border tw-p-3 tw-rounded flex justify-between">
+                    <div><p class="tw-font-bold">@c.Nombre</p><p class="tw-text-xs">@c.Tipo</p></div>
+                    <form asp-action="EliminarConcepto" asp-route-id="@c.IdConcepto" method="post"><button class="tw-text-red-400">x</button></form>
+                </div>
+            }
+        </div>
+    </div>
+
+    <!-- MODAL BOLETA (VISOR) -->
+    <div id="modalBoleta" x-show="showBoleta" class="tw-fixed tw-inset-0 tw-z-50 tw-flex tw-items-center tw-justify-center tw-bg-slate-900/50 tw-backdrop-blur-sm" style="display:none" x-transition>
+        <div class="tw-bg-white tw-rounded-2xl tw-w-full tw-max-w-lg tw-shadow-2xl tw-overflow-hidden" @@click.away="showBoleta = false">
+            <div class="tw-bg-slate-800 tw-text-white tw-p-5 tw-flex tw-justify-between tw-items-center no-print">
+                <h3 class="tw-font-bold tw-text-lg">Detalle de Boleta</h3>
+                <div class="tw-flex tw-gap-2">
+                    <button onclick="window.print()" class="tw-text-slate-300 hover:tw-text-white tw-p-2"><i class="fas fa-print"></i></button>
+                    <button @@click="showBoleta = false" class="tw-text-slate-300 hover:tw-text-white tw-p-2"><i class="fas fa-times"></i></button>
+                </div>
+            </div>
+
+            <div class="tw-p-8" id="boletaContent">
+                <div class="tw-text-center tw-mb-6 tw-border-b tw-pb-4">
+                    <h2 class="tw-text-xl tw-font-bold tw-text-slate-800">BOLETA DE PAGO</h2>
+                    <p class="tw-text-sm tw-text-slate-500">Periodo: <span class="tw-font-bold">@ViewBag.PeriodoActual</span></p>
+                </div>
+
+                <table class="tw-w-full tw-text-sm">
+                    <thead>
+                        <tr class="tw-text-xs tw-text-slate-400 tw-uppercase tw-border-b"><th class="tw-text-left tw-pb-2">Concepto</th><th class="tw-text-right tw-pb-2">Tipo</th><th class="tw-text-right tw-pb-2">Monto</th></tr>
+                    </thead>
+                    <tbody class="tw-divide-y">
+                        <template x-for="d in boletaData">
+                            <tr>
+                                <td class="tw-py-3" x-text="d.concepto"></td>
+                                <td class="tw-py-3 tw-text-right tw-text-xs tw-uppercase tw-font-bold" :class="{'tw-text-emerald-600': d.tipo==='Ingreso', 'tw-text-rose-500': d.tipo==='Descuento', 'tw-text-blue-500': d.tipo==='Aporte'}" x-text="d.tipo"></td>
+                                <td class="tw-py-3 tw-text-right tw-font-mono" x-text="'S/ ' + d.monto.toFixed(2)"></td>
+                            </tr>
+                        </template>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="tw-bg-slate-50 tw-p-4 tw-text-center no-print">
+                <button @@click="showBoleta = false" class="tw-text-sm tw-text-slate-500 hover:tw-text-slate-800 tw-font-bold">Cerrar Vista</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FORMULARIO OCULTO PARA ELIMINAR (SweetAlert Hook) -->
+    <form id="formEliminar" method="post" style="display:none"></form>
+
+</div>
+
+<!-- LÓGICA JS -->
+<script>
+    function nominaApp() {
+        return {
+            tab: 'operaciones',
+            showBoleta: false,
+            boletaData: [],
+            isLoading: false,
+            search: '',
+
+            matchesSearch(nombre, dni) {
+                if(!this.search) return true;
+                const s = this.search.toLowerCase();
+                return (nombre && nombre.toLowerCase().includes(s)) || (dni && dni.includes(s));
+            },
+
+            verBoleta(id) {
+                fetch(`@Url.Action("VerDetalle", "PagoNomina2")?id=${id}`)
+                    .then(r => r.json())
+                    .then(res => {
+                        if(res.success) {
+                            this.boletaData = res.data;
+                            this.showBoleta = true;
+                        }
+                    });
+            },
+
+            confirmarEliminar(id) {
+                Swal.fire({
+                    title: '¿Estás seguro?',
+                    text: "Se eliminará este registro de pago permanentemente.",
+                    icon: 'warning',
+                    showCancelButton: true,
+                    confirmButtonColor: '#d33',
+                    cancelButtonColor: '#3085d6',
+                    confirmButtonText: 'Sí, eliminar',
+                    cancelButtonText: 'Cancelar'
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        const form = document.getElementById('formEliminar');
+                        form.action = `@Url.Action("EliminarPago", "PagoNomina2")?id=${id}`;
+                        form.submit();
+                    }
+                })
+            }
+        }
+    }
+</script>

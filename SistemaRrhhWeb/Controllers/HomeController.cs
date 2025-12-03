@@ -1,6 +1,10 @@
 using Microsoft.AspNetCore.Mvc;
 using SistemaRrhhWeb.Models;
 using System.Diagnostics;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc.Rendering;
+using SistemaRRHH.BLL.Interfaces;
+
 
 namespace SistemaRrhhWeb.Controllers
 {

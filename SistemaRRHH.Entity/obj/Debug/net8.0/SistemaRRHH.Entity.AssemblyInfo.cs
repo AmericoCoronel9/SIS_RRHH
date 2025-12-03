@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SistemaRRHH.Entity")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c297c7cc04d9f65352ad4d7dbaabe02df0401f83")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a3cc9673e0bb8a4b6c90b202020a3935e33672d4")]
 [assembly: System.Reflection.AssemblyProductAttribute("SistemaRRHH.Entity")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SistemaRRHH.Entity")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

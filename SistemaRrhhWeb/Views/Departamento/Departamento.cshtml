@@ -1,0 +1,272 @@
+﻿@model SistemaRrhhWeb.Models.VMDepartamentoIndex
+@{
+    ViewData["Title"] = "Departamentos";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script> tailwind.config = { prefix: 'tw-', corePlugins: { preflight: false } } </script>
+
+<style>
+    .view-container {
+        font-family: 'Inter', sans-serif;
+        background-color: #f8fafc;
+        padding: 2rem;
+    }
+
+    /* Estilo de Tarjeta */
+    .dept-card {
+        background: white;
+        border-radius: 1rem;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+        border: 1px solid #f1f5f9;
+    }
+
+        .dept-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            border-color: #bfdbfe;
+        }
+
+    /* Decoración Superior de la Tarjeta (Barra de color) */
+    .card-top-accent {
+        height: 6px;
+        background: linear-gradient(90deg, #3b82f6 0%, #2563eb 100%);
+        width: 100%;
+    }
+
+    /* Icono del departamento */
+    .dept-icon {
+        width: 50px;
+        height: 50px;
+        background-color: #eff6ff;
+        color: #2563eb;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+
+    /* Modal Styles */
+    .modal {
+        display: none;
+        position: fixed;
+        z-index: 1050;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        overflow: auto;
+        background-color: rgba(0,0,0,0.5);
+        backdrop-filter: blur(2px);
+    }
+
+    .modal-content {
+        background-color: #fff;
+        margin: 5% auto;
+        padding: 0;
+        border-radius: 0.75rem;
+        width: 95%;
+        max-width: 600px;
+        animation: slideDown 0.3s;
+    }
+
+    .modal-header {
+        padding: 1.5rem;
+        border-bottom: 1px solid #e2e8f0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .modal-body {
+        padding: 2rem;
+    }
+
+    @@keyframes slideDown {
+        from {
+            transform: translateY(-20px);
+            opacity: 0;
+        }
+
+        to {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+</style>
+
+<div class="view-container tw-w-full">
+
+    <!-- Encabezado y Acción -->
+    <div class="tw-flex tw-justify-between tw-items-center tw-mb-8">
+        <div>
+            <h2 class="tw-text-3xl tw-font-bold tw-text-gray-800">Departamentos</h2>
+            <p class="tw-text-gray-500 tw-mt-1">Organigrama y estructura de la empresa</p>
+        </div>
+        <button onclick="openModal()" class="tw-bg-blue-600 tw-text-white tw-px-6 tw-py-3 tw-rounded-xl tw-font-semibold tw-shadow-lg hover:tw-bg-blue-700 tw-transition tw-flex tw-items-center">
+            <i class="fas fa-plus tw-mr-2"></i> Crear Área
+        </button>
+    </div>
+
+    <!-- GRID DE TARJETAS (Creativo) -->
+    <div class="tw-grid tw-grid-cols-1 md:tw-grid-cols-2 lg:tw-grid-cols-3 xl:tw-grid-cols-4 tw-gap-6">
+
+        @foreach (var item in Model.ListaDepartamentos)
+        {
+            <div class="dept-card tw-flex tw-flex-col">
+                <div class="card-top-accent"></div>
+
+                <div class="tw-p-6 tw-flex-1">
+                    <!-- Encabezado Tarjeta -->
+                    <div class="tw-flex tw-justify-between tw-items-start">
+                        <div class="dept-icon">
+                            <!-- Icono dinámico simple basado en la primera letra -->
+                            <span class="tw-font-bold">@item.Nombre.Substring(0, 1)</span>
+                        </div>
+
+                        <!-- Badge Estado -->
+                        @if (item.Estado == "Activo")
+                        {
+                            <span class="tw-px-2 tw-py-1 tw-rounded-full tw-text-xs tw-font-medium tw-bg-green-100 tw-text-green-700">Activo</span>
+                        }
+                        else
+                        {
+                            <span class="tw-px-2 tw-py-1 tw-rounded-full tw-text-xs tw-font-medium tw-bg-gray-100 tw-text-gray-500">Inactivo</span>
+                        }
+                    </div>
+
+                    <h3 class="tw-text-xl tw-font-bold tw-text-gray-800 tw-mb-2">@item.Nombre</h3>
+                    <p class="tw-text-sm tw-text-gray-500 tw-line-clamp-2 tw-mb-4" title="@item.Descripcion">
+                        @(string.IsNullOrEmpty(item.Descripcion) ? "Sin descripción definida." : item.Descripcion)
+                    </p>
+
+                    <!-- Sección Jefe -->
+                    <div class="tw-mt-4 tw-pt-4 tw-border-t tw-border-gray-100">
+                        <p class="tw-text-xs tw-text-gray-400 tw-uppercase tw-font-bold tw-tracking-wider tw-mb-2">Liderado por</p>
+                        <div class="tw-flex tw-items-center">
+                            <div class="tw-h-8 tw-w-8 tw-rounded-full tw-bg-indigo-100 tw-text-indigo-600 tw-flex tw-items-center tw-justify-center tw-text-xs tw-font-bold tw-mr-2">
+                                @(item.IdJefeNavigation?.Nombres?.Substring(0, 1) ?? "-")
+                            </div>
+                            <span class="tw-text-sm tw-font-medium tw-text-gray-700">
+                                @(item.IdJefeNavigation != null ? $"{item.IdJefeNavigation.Nombres} {item.IdJefeNavigation.ApellidoPaterno}" : "Sin asignar")
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer Tarjeta (Botones) -->
+                <div class="tw-bg-gray-50 tw-px-6 tw-py-3 tw-border-t tw-border-gray-100 tw-flex tw-justify-end tw-gap-2">
+                    <button onclick="editar(@item.IdDepartamento)" class="tw-text-gray-500 hover:tw-text-blue-600 tw-p-2 hover:tw-bg-blue-50 tw-rounded-lg tw-transition" title="Editar">
+                        <i class="fas fa-pen"></i>
+                    </button>
+
+                    <form asp-action="Eliminar" asp-route-id="@item.IdDepartamento" method="post" onsubmit="return confirm('¿Borrar departamento? Esto podría afectar a los empleados asignados.');" style="display:inline;">
+                        <button type="submit" class="tw-text-gray-500 hover:tw-text-red-600 tw-p-2 hover:tw-bg-red-50 tw-rounded-lg tw-transition" title="Eliminar">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        }
+
+        <!-- Tarjeta "Vacía" para agregar visualmente -->
+        <div onclick="openModal()" class="tw-border-2 tw-border-dashed tw-border-gray-300 tw-rounded-xl tw-flex tw-flex-col tw-items-center tw-justify-center tw-p-6 tw-cursor-pointer hover:tw-border-blue-400 hover:tw-bg-blue-50 tw-transition tw-text-gray-400 hover:tw-text-blue-500 tw-min-h-[250px]">
+            <i class="fas fa-plus-circle tw-text-4xl tw-mb-3"></i>
+            <span class="tw-font-medium">Agregar Área</span>
+        </div>
+
+    </div>
+</div>
+
+<!-- MODAL FORMULARIO -->
+<div id="modalDepto" class="modal">
+    <div class="modal-content">
+        <form asp-action="Crear" method="post" id="formDepto">
+            <div class="modal-header">
+                <h3 class="tw-text-xl tw-font-bold tw-text-gray-800 tw-m-0">Departamento</h3>
+                <button type="button" onclick="closeModal()" class="tw-text-gray-400 hover:tw-text-red-500 tw-bg-transparent tw-border-0 tw-text-2xl tw-cursor-pointer">&times;</button>
+            </div>
+
+            <div class="modal-body">
+                <input type="hidden" asp-for="NuevoDepartamento.IdDepartamento" id="txtId" value="0" />
+
+                <div class="tw-space-y-4">
+                    <div>
+                        <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Nombre del Área *</label>
+                        <input asp-for="NuevoDepartamento.Nombre" id="txtNombre" class="tw-w-full tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-blue-500 tw-outline-none" required placeholder="Ej: Recursos Humanos" />
+                    </div>
+
+                    <div>
+                        <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Jefe / Encargado</label>
+                        <select asp-for="NuevoDepartamento.IdJefe" asp-items="ViewBag.Jefes" id="cmbJefe" class="tw-w-full tw-bg-white tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-blue-500 tw-outline-none">
+                            <option value="">-- Seleccionar Encargado --</option>
+                        </select>
+                        <p class="tw-text-xs tw-text-gray-500 tw-mt-1">Puedes asignar un jefe más tarde si está vacante.</p>
+                    </div>
+
+                    <div>
+                        <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Descripción</label>
+                        <textarea asp-for="NuevoDepartamento.Descripcion" id="txtDescripcion" rows="3" class="tw-w-full tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-blue-500 tw-outline-none" placeholder="Breve descripción de las funciones..."></textarea>
+                    </div>
+
+                    <div>
+                        <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Estado</label>
+                        <select asp-for="NuevoDepartamento.Estado" id="cmbEstado" class="tw-w-full tw-bg-white tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-blue-500 tw-outline-none">
+                            <option value="Activo">Activo</option>
+                            <option value="Inactivo">Inactivo</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tw-bg-gray-50 tw-px-6 tw-py-4 tw-rounded-b-xl tw-text-right tw-border-t tw-border-gray-100">
+                <button type="button" onclick="closeModal()" class="tw-text-gray-600 tw-mr-4 tw-font-medium hover:tw-text-gray-800 tw-cursor-pointer tw-border-0 tw-bg-transparent">Cancelar</button>
+                <button type="submit" class="tw-bg-blue-600 tw-text-white tw-px-6 tw-py-2 tw-rounded-lg tw-font-medium hover:tw-bg-blue-700 tw-shadow-md tw-border-0 tw-cursor-pointer">Guardar</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+    const modal = document.getElementById("modalDepto");
+    const form = document.getElementById("formDepto");
+
+    function openModal() {
+        form.reset();
+        document.getElementById("txtId").value = "0";
+        document.getElementById("cmbEstado").value = "Activo"; // Default
+        form.action = '@Url.Action("Crear", "Departamento")';
+        modal.style.display = "block";
+    }
+
+    function closeModal() {
+        modal.style.display = "none";
+    }
+
+    function editar(id) {
+        // Fetch datos
+        fetch(`@Url.Action("Obtener", "Departamento")?id=${id}`)
+            .then(r => r.json())
+            .then(res => {
+                if(res.success) {
+                    const d = res.data;
+                    document.getElementById("txtId").value = d.idDepartamento;
+                    document.getElementById("txtNombre").value = d.nombre;
+                    document.getElementById("txtDescripcion").value = d.descripcion;
+                    document.getElementById("cmbJefe").value = d.idJefe;
+                    document.getElementById("cmbEstado").value = d.estado;
+
+                    form.action = '@Url.Action("Editar", "Departamento")';
+                    modal.style.display = "block";
+                }
+            });
+    }
+
+    window.onclick = e => { if(e.target == modal) closeModal() };
+</script>

@@ -1,0 +1,163 @@
+﻿@model List<SistemaRRHH.Entity.Asistencia>
+@{
+    ViewData["Title"] = "Control de Asistencia";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script> tailwind.config = { prefix: 'tw-', corePlugins: { preflight: false } } </script>
+
+<style>
+    .view-container {
+        font-family: 'Inter', sans-serif;
+        background-color: #f8fafc;
+        padding: 2rem;
+        min-height: 90vh;
+    }
+
+    /* Reloj Digital */
+    .digital-clock {
+        background: #1e293b;
+        color: #38bdf8;
+        font-family: 'Courier New', monospace;
+        font-size: 3rem;
+        font-weight: bold;
+        padding: 1rem 2rem;
+        border-radius: 1rem;
+        box-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
+        text-align: center;
+        text-shadow: 0 0 10px #38bdf8;
+    }
+
+    .status-badge {
+        padding: 0.25rem 0.75rem;
+        border-radius: 9999px;
+        font-size: 0.75rem;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+
+    .status-presente {
+        background-color: #dcfce7;
+        color: #166534;
+    }
+
+    .status-tardanza {
+        background-color: #fee2e2;
+        color: #991b1b;
+    }
+</style>
+
+<div class="view-container tw-w-full">
+
+    <div class="tw-grid tw-grid-cols-1 lg:tw-grid-cols-3 tw-gap-8">
+
+        <!-- COLUMNA IZQ: RELOJ Y MARCADOR -->
+        <div class="lg:tw-col-span-1 tw-space-y-6">
+
+            <!-- Reloj -->
+            <div class="tw-bg-white tw-p-6 tw-rounded-2xl tw-shadow-sm tw-text-center">
+                <h3 class="tw-text-slate-500 tw-uppercase tw-text-xs tw-font-bold tw-tracking-wider tw-mb-4">Hora del Sistema</h3>
+                <div id="reloj" class="digital-clock">00:00:00</div>
+                <p class="tw-mt-4 tw-text-slate-400 tw-font-medium">@DateTime.Now.ToString("dddd, dd MMMM yyyy")</p>
+            </div>
+
+            <!-- Panel de Marcación -->
+            <div class="tw-bg-white tw-p-6 tw-rounded-2xl tw-shadow-lg tw-border-t-4 tw-border-blue-500">
+                <h2 class="tw-text-xl tw-font-bold tw-text-slate-800 tw-mb-4">Registrar Actividad</h2>
+                <form asp-action="Marcar" method="post">
+                    <div class="tw-mb-4">
+                        <label class="tw-block tw-text-sm tw-font-bold tw-text-slate-700 tw-mb-2">Seleccionar Empleado</label>
+                        <select name="idEmpleado" asp-items="ViewBag.Empleados" class="tw-w-full tw-border tw-border-slate-300 tw-rounded-lg tw-p-3 focus:tw-outline-none focus:tw-ring-2 focus:tw-ring-blue-500" required>
+                            <option value="">-- Buscar... --</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="tw-w-full tw-bg-blue-600 tw-text-white tw-py-4 tw-rounded-xl tw-font-bold tw-text-lg hover:tw-bg-blue-700 tw-transition tw-shadow-md hover:tw-shadow-lg tw-flex tw-justify-center tw-items-center">
+                        <i class="fas fa-fingerprint tw-mr-3 tw-text-2xl"></i> MARCAR AHORA
+                    </button>
+                </form>
+            </div>
+
+            <!-- Asignación Rápida de Horario -->
+            <div class="tw-bg-slate-100 tw-p-6 tw-rounded-2xl tw-border tw-border-slate-200">
+                <h3 class="tw-text-sm tw-font-bold tw-text-slate-600 tw-mb-3">Asignar Horario Fijo</h3>
+                <form asp-action="AsignarHorario" method="post" class="tw-space-y-3">
+                    <select name="idEmpleado" asp-items="ViewBag.Empleados" class="tw-w-full tw-bg-white tw-border tw-p-2 tw-rounded-lg tw-text-sm"></select>
+                    <select name="idHorario" asp-items="ViewBag.Horarios" class="tw-w-full tw-bg-white tw-border tw-p-2 tw-rounded-lg tw-text-sm"></select>
+                    <button class="tw-w-full tw-bg-slate-700 tw-text-white tw-py-2 tw-rounded-lg tw-text-sm tw-font-bold hover:tw-bg-slate-800">Guardar Asignación</button>
+                </form>
+            </div>
+
+        </div>
+
+        <!-- COLUMNA DER: TABLA DE HOY -->
+        <div class="lg:tw-col-span-2">
+            <div class="tw-bg-white tw-rounded-2xl tw-shadow-sm tw-overflow-hidden tw-border tw-border-slate-100">
+                <div class="tw-p-6 tw-border-b tw-border-slate-100 tw-flex tw-justify-between tw-items-center">
+                    <div>
+                        <h2 class="tw-text-xl tw-font-bold tw-text-slate-800">Asistencia Diaria</h2>
+                        <p class="tw-text-slate-500 tw-text-sm">Registros del día de hoy</p>
+                    </div>
+                    <div class="tw-text-right">
+                        <span class="tw-text-3xl tw-font-bold tw-text-emerald-600">@Model.Count</span>
+                        <p class="tw-text-xs tw-font-bold tw-text-slate-400 tw-uppercase">Marcaciones</p>
+                    </div>
+                </div>
+
+                <table class="tw-w-full tw-text-left">
+                    <thead class="tw-bg-slate-50 tw-text-xs tw-font-bold tw-text-slate-500 tw-uppercase">
+                        <tr>
+                            <th class="tw-p-4">Empleado</th>
+                            <th class="tw-p-4">Entrada</th>
+                            <th class="tw-p-4">Salida</th>
+                            <th class="tw-p-4">Estado</th>
+                            <th class="tw-p-4 tw-text-right">Hrs. Trab.</th>
+                        </tr>
+                    </thead>
+                    <tbody class="tw-divide-y tw-divide-slate-100 tw-text-sm">
+                        @foreach (var item in Model)
+                        {
+                            <tr class="hover:tw-bg-slate-50">
+                                <td class="tw-p-4">
+                                    <div class="tw-font-bold tw-text-slate-700">@item.IdEmpleadoNavigation?.Nombres</div>
+                                    <div class="tw-text-xs tw-text-slate-400">@item.IdEmpleadoNavigation?.CodigoEmpleado</div>
+                                </td>
+                                <td class="tw-p-4 tw-font-mono">@item.HoraEntrada?.ToString(@"hh\:mm")</td>
+                                <td class="tw-p-4 tw-font-mono">@(item.HoraSalida?.ToString(@"hh\:mm") ?? "--:--")</td>
+                                <td class="tw-p-4">
+                                    @if (item.Estado == "Presente")
+                                    {
+                                        <span class="status-badge status-presente">A TIEMPO</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="status-badge status-tardanza">TARDE (@item.MinutosTardanza min)</span>
+                                    }
+                                </td>
+                                <td class="tw-p-4 tw-text-right tw-font-bold tw-text-slate-700">
+                                    @(item.HorasTrabajadas > 0 ? item.HorasTrabajadas?.ToString("N2") : "-")
+                                </td>
+                            </tr>
+                        }
+                        @if (!Model.Any())
+                        {
+                            <tr><td colspan="5" class="tw-p-8 tw-text-center tw-text-slate-400">Aún nadie ha marcado asistencia hoy.</td></tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    // Script para el Reloj Digital
+    function actualizarReloj() {
+        const now = new Date();
+        const timeString = now.toLocaleTimeString('es-PE', { hour12: false });
+        document.getElementById('reloj').innerText = timeString;
+    }
+    setInterval(actualizarReloj, 1000);
+    actualizarReloj(); // Ejecutar al inicio
+</script>

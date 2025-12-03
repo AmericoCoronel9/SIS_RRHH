@@ -1,0 +1,140 @@
+﻿@{
+    Layout = null;
+    ViewData["Title"] = "Iniciar Sesión";
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bienvenido - Sistema RRHH</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fuente Poppins (Muy similar a la de la imagen) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Iconos -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Efecto de líneas decorativas en el fondo azul (opcional para darle ese toque "tech") */
+        .bg-pattern {
+            background-image: linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="min-h-screen flex w-full">
+
+        <!-- SECCIÓN IZQUIERDA (AZUL) -->
+        <div class="hidden lg:flex w-1/2 bg-gradient-to-br from-blue-900 to-blue-600 items-center justify-center relative overflow-hidden text-white px-12">
+            <!-- Patrón decorativo sutil -->
+            <div class="absolute inset-0 bg-pattern opacity-30"></div>
+
+            <!-- Círculos decorativos desenfocados (Estilo moderno) -->
+            <div class="absolute top-0 left-0 w-64 h-64 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
+            <div class="absolute bottom-0 right-0 w-64 h-64 bg-indigo-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
+
+            <div class="relative z-10 max-w-lg">
+                <!-- Icono Grande -->
+                <div class="text-6xl mb-6">
+                    <i class="fas fa-asterisk text-blue-200"></i> <!-- Asterisco estilo la imagen -->
+                </div>
+
+                <h1 class="text-5xl font-bold mb-2 tracking-tight">Hola!</h1>
+                <h1 class="text-5xl font-bold mb-6 tracking-tight text-blue-100">
+                    Bienvenido <span class="text-3xl">👋</span>
+                </h1>
+
+                <p class="text-lg text-blue-100 leading-relaxed opacity-90">
+                    Administra tu personal, nóminas y asistencias de manera eficiente.
+                    <br><br>
+                    "La productividad nunca es un accidente. Siempre es el resultado de un compromiso con la excelencia."
+                </p>
+
+                <div class="mt-12 text-sm text-blue-200 opacity-60">
+                    &copy; 2024 Sistema RRHH Ponponpurin.
+                </div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN DERECHA (FORMULARIO BLANCO) -->
+        <div class="w-full lg:w-1/2 flex flex-col justify-center bg-white px-8 md:px-16 lg:px-24 py-12 relative shadow-2xl lg:shadow-none">
+
+            <div class="w-full max-w-md mx-auto">
+                <!-- Logo Móvil (Solo visible en pantallas pequeñas) -->
+                <div class="lg:hidden mb-8 text-blue-600 text-3xl font-bold">
+                    <i class="fas fa-asterisk"></i> RRHH
+                </div>
+
+                <!-- Marca Superior -->
+                <h3 class="text-lg font-bold text-gray-900 mb-12 hidden lg:block">Sistema RRHH</h3>
+
+                <!-- Encabezado -->
+                <div class="mb-10">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-2">¡Qué bueno verte!</h2>
+                    <p class="text-gray-500 text-sm">
+                        Por favor, ingresa tus credenciales para acceder al panel.
+                    </p>
+                </div>
+
+                <!-- Alerta de Error -->
+                @if (ViewBag.Error != null)
+                {
+                    <div class="flex items-center p-4 mb-6 text-sm text-red-700 bg-red-50 rounded-lg border-l-4 border-red-500" role="alert">
+                        <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"></path></svg>
+                        <span>@ViewBag.Error</span>
+                    </div>
+                }
+
+                <!-- Formulario -->
+                <form asp-controller="Acceso" asp-action="Login" method="post" class="space-y-6">
+
+                    <!-- Usuario -->
+                    <div class="group">
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Usuario</label>
+                        <input type="text" name="username" required
+                               class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all duration-200 text-gray-900 placeholder-gray-400"
+                               placeholder="ejemplo@empresa.com">
+                    </div>
+
+                    <!-- Contraseña -->
+                    <div class="group">
+                        <div class="flex justify-between items-center mb-2">
+                            <label class="block text-sm font-semibold text-gray-700">Contraseña</label>
+                            <a href="#" class="text-xs font-medium text-gray-500 hover:text-blue-600 transition-colors">¿Olvidaste tu contraseña?</a>
+                        </div>
+                        <input type="password" name="password" required
+                               class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all duration-200 text-gray-900 placeholder-gray-400"
+                               placeholder="••••••••">
+                    </div>
+
+                    <!-- Botón Negro/Oscuro como en la imagen -->
+                    <button type="submit"
+                            class="w-full bg-gray-900 text-white font-bold py-3.5 px-4 rounded-lg hover:bg-black focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-900 transition-all transform hover:-translate-y-0.5 shadow-lg mt-4">
+                        Ingresar Ahora
+                    </button>
+
+                    <!-- Divisor (Opcional) -->
+                    <div class="relative mt-8">
+                        <div class="absolute inset-0 flex items-center">
+                            <span class="w-full border-t border-gray-200"></span>
+                        </div>
+                        <div class="relative flex justify-center text-xs uppercase">
+                            <span class="bg-white px-2 text-gray-400">Seguridad Corporativa</span>
+                        </div>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

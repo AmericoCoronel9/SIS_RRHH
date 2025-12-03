@@ -28,8 +28,32 @@ build_property._RazorSourceGeneratorDebug =
 build_property.EffectiveAnalysisLevelStyle = 8.0
 build_property.EnableCodeStyleSeverity = 
 
+[C:/Users/Coronel/Desktop/SISTEMA_PUNPUPURIN/SolucionSistemaRRhh/SistemaRrhhWeb/Views/Acceso/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjZXNvXExvZ2luLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Coronel/Desktop/SISTEMA_PUNPUPURIN/SolucionSistemaRRhh/SistemaRrhhWeb/Views/Asistencia/SeccionAsistencia.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXNpc3RlbmNpYVxTZWNjaW9uQXNpc3RlbmNpYS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Coronel/Desktop/SISTEMA_PUNPUPURIN/SolucionSistemaRRhh/SistemaRrhhWeb/Views/Cargo/SeccionCargo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FyZ29cU2VjY2lvbkNhcmdvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Coronel/Desktop/SISTEMA_PUNPUPURIN/SolucionSistemaRRhh/SistemaRrhhWeb/Views/Contacto/SeccionContacto.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29udGFjdG9cU2VjY2lvbkNvbnRhY3RvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/Coronel/Desktop/SISTEMA_PUNPUPURIN/SolucionSistemaRRhh/SistemaRrhhWeb/Views/Dashboard/dashboard.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkXGRhc2hib2FyZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Coronel/Desktop/SISTEMA_PUNPUPURIN/SolucionSistemaRRhh/SistemaRrhhWeb/Views/Departamento/Departamento.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0YW1lbnRvXERlcGFydGFtZW50by5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Coronel/Desktop/SISTEMA_PUNPUPURIN/SolucionSistemaRRhh/SistemaRrhhWeb/Views/Historial/SeccionHistorial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSGlzdG9yaWFsXFNlY2Npb25IaXN0b3JpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/Coronel/Desktop/SISTEMA_PUNPUPURIN/SolucionSistemaRRhh/SistemaRrhhWeb/Views/Home/Index.cshtml]
@@ -38,6 +62,14 @@ build_metadata.AdditionalFiles.CssScope =
 
 [C:/Users/Coronel/Desktop/SISTEMA_PUNPUPURIN/SolucionSistemaRRhh/SistemaRrhhWeb/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Coronel/Desktop/SISTEMA_PUNPUPURIN/SolucionSistemaRRhh/SistemaRrhhWeb/Views/Horario/SeccionHorario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9yYXJpb1xTZWNjaW9uSG9yYXJpby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Coronel/Desktop/SISTEMA_PUNPUPURIN/SolucionSistemaRRhh/SistemaRrhhWeb/Views/PagoNomina2/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFnb05vbWluYTJcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/Coronel/Desktop/SISTEMA_PUNPUPURIN/SolucionSistemaRRhh/SistemaRrhhWeb/Views/Personal/SeccionEmpleado.cshtml]

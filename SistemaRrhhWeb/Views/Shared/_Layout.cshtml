@@ -72,10 +72,10 @@
                 <div id="collapsePersonal" class="collapse" data-parent="#accordionSidebar">
                     <div class="bg-white py-2 collapse-inner rounded">
                         <a class="collapse-item" href="@Url.Action("Index","Empleado")">Empleado</a>
-                        <a class="collapse-item" href="productos.html">Departamentos</a>
-                        <a class="collapse-item" href="productos.html">Cargos</a>
-                        <a class="collapse-item" href="productos.html">Contactos emergencia</a>
-                        <a class="collapse-item" href="productos.html">Historial Laboral</a>
+                        <a class="collapse-item" href="@Url.Action("SeccionDepartamento", "Departamento")">Departamentos</a>
+                        <a class="collapse-item" href="@Url.Action("SeccionCargo", "Cargo")">Cargos</a>
+                        <a class="collapse-item" href="@Url.Action("SeccionContacto", "Contacto")">Contactos emergencia</a>
+                        <a class="collapse-item" href="@Url.Action("SeccionHistorial", "Historial")">Historial Laboral</a>
                     </div>
                 </div>
             </li>
@@ -88,7 +88,7 @@
                 </a>
                 <div id="collapseNomina" class="collapse" data-parent="#accordionSidebar">
                     <div class="bg-white py-2 collapse-inner rounded">
-                        <a class="collapse-item" href="historial_venta.html">Procesar Nomina</a>
+                        <a class="collapse-item" href="@Url.Action("Index", "PagoNomina2")">Procesar Nomina</a>
                         <a class="collapse-item" href="historial_venta.html">Periodo de nomina</a>
                         <a class="collapse-item" href="historial_venta.html">Conceptos</a>
                         <a class="collapse-item" href="historial_venta.html">Detalles de pago</a>
@@ -106,9 +106,9 @@
                 </a>
                 <div id="collapseAsistencia" class="collapse" data-parent="#accordionSidebar">
                     <div class="bg-white py-2 collapse-inner rounded">
-                        <a class="collapse-item" href="reporte_venta.html">Registro Diario</a>
+                        <a class="collapse-item" href="@Url.Action("SeccionHorario", "Horario")">Registro Diario</a>
                         <a class="collapse-item" href="reporte_venta.html">Horarios</a>
-                        <a class="collapse-item" href="reporte_venta.html">Asignacion de Horarios</a>
+                        <a class="collapse-item" href="@Url.Action("SeccionAsistencia", "Asistencia")">Asignacion de Horarios</a>
                         <a class="collapse-item" href="reporte_venta.html">Ausencia</a>
                         <a class="collapse-item" href="reporte_venta.html">Reportes de Tardanzas</a>
                     </div>
@@ -242,7 +242,7 @@
                                     Perfil
                                 </a>
                                 <div class="dropdown-divider"></div>
-                                <a class="dropdown-item" href="#" data-toggle="modal" data-target="#logoutModal">
+                                <a class="dropdown-item" href="@Url.Action("Salir", "Acceso")" data-target="#logoutModal">
                                     <i class="fas fa-sign-out-alt fa-sm fa-fw mr-2 text-gray-400"></i>
                                     Salir
                                 </a>

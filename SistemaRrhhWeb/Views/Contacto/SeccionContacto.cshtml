@@ -1,0 +1,299 @@
+﻿@model SistemaRrhhWeb.Models.VMContactoIndex
+@{
+    ViewData["Title"] = "Contactos de Emergencia";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script> tailwind.config = { prefix: 'tw-', corePlugins: { preflight: false } } </script>
+
+<style>
+    .view-container {
+        font-family: 'Inter', sans-serif;
+        background-color: #f8fafc;
+        padding: 2rem;
+    }
+
+    /* Tarjeta estilo SOS */
+    .sos-card {
+        background: white;
+        border-radius: 1rem;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        border: 1px solid #fee2e2; /* Borde rojo suave */
+        transition: all 0.3s ease;
+        position: relative;
+    }
+
+        .sos-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            border-color: #fca5a5;
+        }
+
+    /* Header Rojo de Emergencia */
+    .sos-header {
+        background: linear-gradient(135deg, #ef4444 0%, #b91c1c 100%);
+        padding: 1rem;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .relation-badge {
+        background-color: rgba(255,255,255,0.2);
+        padding: 0.25rem 0.75rem;
+        border-radius: 9999px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+    }
+
+    /* Botón de Llamada */
+    .btn-call {
+        background-color: #10b981;
+        color: white;
+        width: 100%;
+        padding: 0.75rem;
+        border-radius: 0.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        transition: background 0.2s;
+        text-decoration: none;
+    }
+
+        .btn-call:hover {
+            background-color: #059669;
+            text-decoration: none;
+            color: white;
+        }
+
+    /* Modal */
+    .modal {
+        display: none;
+        position: fixed;
+        z-index: 1050;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        overflow: auto;
+        background-color: rgba(0,0,0,0.5);
+        backdrop-filter: blur(2px);
+    }
+
+    .modal-content {
+        background-color: #fff;
+        margin: 5% auto;
+        padding: 0;
+        border-radius: 0.75rem;
+        width: 95%;
+        max-width: 600px;
+        animation: slideDown 0.3s;
+    }
+
+    .modal-header {
+        padding: 1.5rem;
+        border-bottom: 1px solid #e2e8f0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .modal-body {
+        padding: 2rem;
+    }
+
+    @@keyframes slideDown {
+        from {
+            transform: translateY(-20px);
+            opacity: 0;
+        }
+
+        to {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+</style>
+
+<div class="view-container tw-w-full">
+
+    <!-- Encabezado -->
+    <div class="tw-flex tw-justify-between tw-items-end tw-mb-8">
+        <div>
+            <h2 class="tw-text-3xl tw-font-bold tw-text-gray-800">Contactos de Emergencia (SOS)</h2>
+            <p class="tw-text-red-500 tw-font-medium">Directorio de respuesta rápida ante incidentes.</p>
+        </div>
+        <button onclick="openModal()" class="tw-bg-red-600 tw-text-white tw-px-6 tw-py-3 tw-rounded-xl tw-font-semibold tw-shadow-lg hover:tw-bg-red-700 tw-transition tw-flex tw-items-center">
+            <i class="fas fa-heartbeat tw-mr-2"></i> Agregar Contacto
+        </button>
+    </div>
+
+    <!-- GRID DE TARJETAS SOS -->
+    <div class="tw-grid tw-grid-cols-1 md:tw-grid-cols-2 lg:tw-grid-cols-3 xl:tw-grid-cols-4 tw-gap-6">
+
+        @foreach (var item in Model.ListaContactos)
+        {
+            <div class="sos-card tw-flex tw-flex-col">
+
+                <!-- Header (Empleado) -->
+                <div class="sos-header">
+                    <div class="tw-flex tw-items-center tw-gap-3">
+                        <div class="tw-w-10 tw-h-10 tw-rounded-full tw-bg-white tw-text-red-600 tw-flex tw-items-center tw-justify-center tw-font-bold tw-text-sm">
+                            @(item.IdEmpleadoNavigation?.Nombres?.Substring(0, 1) ?? "E")
+                        </div>
+                        <div class="tw-leading-tight">
+                            <p class="tw-text-xs tw-opacity-80">EMPLEADO</p>
+                            <p class="tw-font-bold tw-text-sm">@(item.IdEmpleadoNavigation?.Nombres ?? "Desconocido")</p>
+                        </div>
+                    </div>
+                    <i class="fas fa-exclamation-triangle tw-text-white tw-opacity-30 tw-text-2xl"></i>
+                </div>
+
+                <!-- Body (Contacto) -->
+                <div class="tw-p-6 tw-flex-1">
+                    <div class="tw-flex tw-justify-between tw-items-start tw-mb-4">
+                        <div>
+                            <h3 class="tw-text-lg tw-font-bold tw-text-gray-800">@item.NombreCompleto</h3>
+                            <p class="tw-text-xs tw-text-gray-400">Nombre del contacto</p>
+                        </div>
+                        <span class="relation-badge tw-bg-red-100 tw-text-red-700">@item.Parentesco</span>
+                    </div>
+
+                    <div class="tw-space-y-3">
+                        <div class="tw-flex tw-items-start tw-gap-3">
+                            <i class="fas fa-map-marker-alt tw-text-gray-400 tw-mt-1"></i>
+                            <p class="tw-text-sm tw-text-gray-600 tw-line-clamp-2">@(item.Direccion ?? "Sin dirección registrada")</p>
+                        </div>
+                    </div>
+
+                    <!-- Botón Llamar -->
+                    <div class="tw-mt-6">
+                        <a href="tel:@item.Telefono" class="btn-call">
+                            <i class="fas fa-phone-alt tw-mr-2"></i> @item.Telefono
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Footer (Acciones) -->
+                <div class="tw-bg-gray-50 tw-px-6 tw-py-3 tw-border-t tw-border-gray-100 tw-flex tw-justify-end tw-gap-2">
+                    <button onclick="editar(@item.IdContacto)" class="tw-text-gray-400 hover:tw-text-blue-600 tw-transition" title="Editar">
+                        <i class="fas fa-pen"></i>
+                    </button>
+                    <form asp-action="Eliminar" asp-route-id="@item.IdContacto" method="post" onsubmit="return confirm('¿Eliminar contacto?');" style="display:inline;">
+                        <button type="submit" class="tw-text-gray-400 hover:tw-text-red-500 tw-transition tw-bg-transparent tw-border-0" title="Eliminar">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        }
+
+        <!-- Tarjeta Vacía -->
+        <div onclick="openModal()" class="tw-border-2 tw-border-dashed tw-border-red-200 tw-rounded-xl tw-flex tw-flex-col tw-items-center tw-justify-center tw-p-6 tw-cursor-pointer hover:tw-border-red-400 hover:tw-bg-red-50 tw-transition tw-text-red-300 hover:tw-text-red-500 tw-min-h-[250px]">
+            <i class="fas fa-plus-circle tw-text-4xl tw-mb-3"></i>
+            <span class="tw-font-medium">Vincular Contacto</span>
+        </div>
+
+    </div>
+</div>
+
+<!-- MODAL FORMULARIO -->
+<div id="modalContacto" class="modal">
+    <div class="modal-content">
+        <form asp-action="Crear" method="post" id="formContacto">
+            <div class="modal-header">
+                <h3 class="tw-text-xl tw-font-bold tw-text-gray-800 tw-m-0">Datos de Emergencia</h3>
+                <button type="button" onclick="closeModal()" class="tw-text-gray-400 hover:tw-text-red-500 tw-bg-transparent tw-border-0 tw-text-2xl tw-cursor-pointer">&times;</button>
+            </div>
+
+            <div class="modal-body">
+                <input type="hidden" asp-for="NuevoContacto.IdContacto" id="txtId" value="0" />
+
+                <div class="tw-space-y-5">
+
+                    <!-- Empleado -->
+                    <div>
+                        <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Empleado (Titular) *</label>
+                        <select asp-for="NuevoContacto.IdEmpleado" asp-items="ViewBag.Empleados" id="cmbEmpleado" class="tw-w-full tw-bg-white tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-red-500 tw-outline-none" required>
+                            <option value="">-- Buscar Empleado --</option>
+                        </select>
+                    </div>
+
+                    <div class="tw-grid tw-grid-cols-2 tw-gap-4">
+                        <div>
+                            <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Nombre Contacto *</label>
+                            <input asp-for="NuevoContacto.NombreCompleto" id="txtNombre" class="tw-w-full tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-red-500 tw-outline-none" required placeholder="Ej: Juan Perez" />
+                        </div>
+                        <div>
+                            <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Parentesco *</label>
+                            <select asp-for="NuevoContacto.Parentesco" asp-items="ViewBag.Parentescos" id="cmbParentesco" class="tw-w-full tw-bg-white tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-red-500 tw-outline-none" required>
+                                <option value="">Seleccione...</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Teléfono de Emergencia *</label>
+                        <div class="tw-relative">
+                            <span class="tw-absolute tw-left-3 tw-top-2 tw-text-gray-400"><i class="fas fa-phone"></i></span>
+                            <input asp-for="NuevoContacto.Telefono" id="txtTelefono" class="tw-w-full tw-border tw-border-gray-300 tw-rounded-lg tw-pl-9 tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-red-500 tw-outline-none" required placeholder="999-999-999" />
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="tw-block tw-text-sm tw-font-medium tw-text-gray-700 tw-mb-1">Dirección Física</label>
+                        <textarea asp-for="NuevoContacto.Direccion" id="txtDireccion" rows="2" class="tw-w-full tw-border tw-border-gray-300 tw-rounded-lg tw-px-3 tw-py-2 focus:tw-ring-2 focus:tw-ring-red-500 tw-outline-none" placeholder="Lugar donde ubicarlo..."></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tw-bg-gray-50 tw-px-6 tw-py-4 tw-rounded-b-xl tw-text-right tw-border-t tw-border-gray-100">
+                <button type="button" onclick="closeModal()" class="tw-text-gray-600 tw-mr-4 tw-font-medium hover:tw-text-gray-800 tw-cursor-pointer tw-border-0 tw-bg-transparent">Cancelar</button>
+                <button type="submit" class="tw-bg-red-600 tw-text-white tw-px-6 tw-py-2 tw-rounded-lg tw-font-medium hover:tw-bg-red-700 tw-shadow-md tw-border-0 tw-cursor-pointer">Guardar Contacto</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+    const modal = document.getElementById("modalContacto");
+    const form = document.getElementById("formContacto");
+
+    function openModal() {
+        form.reset();
+        document.getElementById("txtId").value = "0";
+        form.action = '@Url.Action("Crear", "Contacto")';
+        modal.style.display = "block";
+    }
+
+    function closeModal() {
+        modal.style.display = "none";
+    }
+
+    function editar(id) {
+        fetch(`@Url.Action("Obtener", "Contacto")?id=${id}`)
+            .then(r => r.json())
+            .then(res => {
+                if(res.success) {
+                    const d = res.data;
+                    document.getElementById("txtId").value = d.idContacto;
+                    document.getElementById("cmbEmpleado").value = d.idEmpleado;
+                    document.getElementById("txtNombre").value = d.nombreCompleto;
+                    document.getElementById("cmbParentesco").value = d.parentesco;
+                    document.getElementById("txtTelefono").value = d.telefono;
+                    document.getElementById("txtDireccion").value = d.direccion;
+
+                    form.action = '@Url.Action("Editar", "Contacto")';
+                    modal.style.display = "block";
+                }
+            });
+    }
+
+    window.onclick = e => { if(e.target == modal) closeModal() };
+</script>
